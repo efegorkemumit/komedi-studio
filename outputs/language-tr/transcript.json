@@ -1,0 +1,115 @@
+{
+  "method": "local ASR + scripted text comparison; no phoneme alignment",
+  "segments": [
+    {
+      "start": 0.25,
+      "end": 4.01,
+      "text": "Selamünaleyküm. Hemşerim, Allah'ın selamını da mı almıyorsun?",
+      "words": [
+        {
+          "start": 0.25,
+          "end": 1.33,
+          "word": " Selamünaleyküm.",
+          "probability": 0.8949074248472849
+        },
+        {
+          "start": 1.59,
+          "end": 2.05,
+          "word": " Hemşerim",
+          "probability": 0.631561516225338
+        },
+        {
+          "start": 2.05,
+          "end": 2.37,
+          "word": " Allah",
+          "probability": 0.6992990374565125
+        },
+        {
+          "start": 2.37,
+          "end": 2.57,
+          "word": "'ın",
+          "probability": 0.9634912610054016
+        },
+        {
+          "start": 2.57,
+          "end": 3.09,
+          "word": " selamını",
+          "probability": 0.9828283190727234
+        },
+        {
+          "start": 3.09,
+          "end": 3.23,
+          "word": " da",
+          "probability": 0.7797539234161377
+        },
+        {
+          "start": 3.23,
+          "end": 3.37,
+          "word": " mı",
+          "probability": 0.9625809192657471
+        },
+        {
+          "start": 3.37,
+          "end": 3.83,
+          "word": " almıyorsun?",
+          "probability": 0.9050554931163788
+        }
+      ]
+    },
+    {
+      "start": 4.41,
+      "end": 8.83,
+      "text": "Başkasının selamını niye getiriyorsun? Senin selamın yok mu?",
+      "words": [
+        {
+          "start": 4.41,
+          "end": 5.15,
+          "word": " Başkasının",
+          "probability": 0.9400689005851746
+        },
+        {
+          "start": 5.15,
+          "end": 5.8100000000000005,
+          "word": " selamını",
+          "probability": 0.9908964236577352
+        },
+        {
+          "start": 5.8100000000000005,
+          "end": 6.03,
+          "word": " niye",
+          "probability": 0.9896210432052612
+        },
+        {
+          "start": 6.03,
+          "end": 6.79,
+          "word": " getiriyorsun?",
+          "probability": 0.9779776334762573
+        },
+        {
+          "start": 7.35,
+          "end": 7.550000000000001,
+          "word": " Senin",
+          "probability": 0.9878090620040894
+        },
+        {
+          "start": 7.550000000000001,
+          "end": 8.21,
+          "word": " selamın",
+          "probability": 0.9859955310821533
+        },
+        {
+          "start": 8.21,
+          "end": 8.43,
+          "word": " yok",
+          "probability": 0.9939848780632019
+        },
+        {
+          "start": 8.43,
+          "end": 8.65,
+          "word": " mu?",
+          "probability": 0.9826627969741821
+        }
+      ]
+    }
+  ]
+}

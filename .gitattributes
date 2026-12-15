@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.mp4 binary
+*.m4a binary
+*.wav binary
+*.jpg binary
+*.png binary
+*.zip binary
+# Preserve exact bytes used by the renderer and audio-preparation checks.
+engine/studio.js -text whitespace=cr-at-eol
+outputs/*/transcript.json -text whitespace=cr-at-eol
+projects/*/lip-reference.json -text whitespace=cr-at-eol
+tools/reference_lips.py -text whitespace=cr-at-eol
+skills/** -text whitespace=cr-at-eol

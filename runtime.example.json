@@ -1,0 +1,12 @@
+{
+  "python": "/path/to/render-environment/python",
+  "chromium": "/path/to/chromium",
+  "tts_python": "/path/to/installed-chatterbox-environment/python",
+  "tts_models": "/path/to/chatterbox-multilingual-v3",
+  "asr": {
+    "python": "/path/to/faster-whisper-environment/python",
+    "deps": "/path/to/faster-whisper/site-packages",
+    "models": "/path/to/cached-whisper-small"
+  },
+  "measurement_python": "/path/to/python-with-opencv-numpy-pillow"
+}

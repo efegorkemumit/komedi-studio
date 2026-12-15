@@ -1,0 +1,305 @@
+{
+  "method": "source-mouth-measurement-v1",
+  "source_pixels_in_render": false,
+  "notes": "Authored mouth ROIs, source-frame color segmentation, normalized scalar controls only. Not audio phoneme alignment.",
+  "tracks": [
+    {
+      "actor": "elder",
+      "start": 0,
+      "end": 4.266666666666667,
+      "roi": [
+        240,
+        545,
+        330,
+        615
+      ],
+      "face_width": 190,
+      "teeth": false,
+      "shot": "arrival",
+      "roi_keys": [
+        {
+          "t": 0,
+          "value": [
+            0,
+            548,
+            87,
+            615
+          ]
+        },
+        {
+          "t": 1.8,
+          "value": [
+            240,
+            545,
+            330,
+            615
+          ]
+        }
+      ],
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "spiky",
+      "start": 4.266666666666667,
+      "end": 8.733333333333333,
+      "roi": [
+        330,
+        622,
+        454,
+        705
+      ],
+      "face_width": 210,
+      "teeth": false,
+      "shot": "reply",
+      "min_red": 50,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "elder",
+      "start": 8.733333333333333,
+      "end": 14.266666666666667,
+      "roi": [
+        180,
+        688,
+        294,
+        738
+      ],
+      "face_width": 205,
+      "teeth": false,
+      "shot": "pair",
+      "min_red": 50,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "youth",
+      "start": 8.733333333333333,
+      "end": 14.266666666666667,
+      "roi": [
+        477,
+        701,
+        555,
+        763
+      ],
+      "face_width": 170,
+      "teeth": false,
+      "shot": "pair",
+      "min_red": 65
+    },
+    {
+      "actor": "elder",
+      "start": 14.266666666666667,
+      "end": 18.5,
+      "roi": [
+        298,
+        726,
+        421,
+        794
+      ],
+      "face_width": 320,
+      "teeth": false,
+      "shot": "elder",
+      "min_red": 50,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "elder",
+      "start": 18.5,
+      "end": 22.9,
+      "roi": [
+        338,
+        651,
+        430,
+        714
+      ],
+      "face_width": 180,
+      "teeth": false,
+      "shot": "question",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "spiky",
+      "start": 22.9,
+      "end": 30.933333333333334,
+      "roi": [
+        72,
+        474,
+        179,
+        548
+      ],
+      "face_width": 200,
+      "teeth": false,
+      "shot": "snakes",
+      "min_red": 50,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "spiky",
+      "start": 30.933333333333334,
+      "end": 35.06666666666667,
+      "roi": [
+        295,
+        655,
+        433,
+        747
+      ],
+      "face_width": 220,
+      "teeth": false,
+      "shot": "taunt",
+      "min_red": 50,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "elder",
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "roi": [
+        130,
+        683,
+        245,
+        742
+      ],
+      "face_width": 200,
+      "teeth": false,
+      "shot": "leave",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "youth",
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "roi": [
+        472,
+        705,
+        559,
+        766
+      ],
+      "face_width": 180,
+      "teeth": false,
+      "shot": "leave",
+      "min_red": 65
+    },
+    {
+      "actor": "youth",
+      "start": 45.0,
+      "end": 46.2,
+      "roi": [
+        480,
+        640,
+        560,
+        746
+      ],
+      "face_width": 180,
+      "teeth": false,
+      "shot": "car",
+      "min_red": 65
+    },
+    {
+      "actor": "elder",
+      "start": 45.0,
+      "end": 46.2,
+      "roi": [
+        165,
+        661,
+        260,
+        716
+      ],
+      "face_width": 190,
+      "teeth": false,
+      "shot": "car",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "spiky",
+      "start": 46.2,
+      "end": 48.9,
+      "roi": [
+        329,
+        675,
+        431,
+        750
+      ],
+      "face_width": 190,
+      "teeth": false,
+      "shot": "car_spiky",
+      "min_red": 50,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "elder",
+      "start": 48.9,
+      "end": 51.8,
+      "roi": [
+        285,
+        725,
+        381,
+        781
+      ],
+      "face_width": 220,
+      "teeth": false,
+      "shot": "car_elder",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "elder",
+      "start": 51.8,
+      "end": 56.733333333333334,
+      "roi": [
+        269,
+        728,
+        380,
+        802
+      ],
+      "face_width": 290,
+      "teeth": false,
+      "shot": "prayer",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    },
+    {
+      "actor": "spiky",
+      "start": 56.733333333333334,
+      "end": 59.5,
+      "roi": [
+        326,
+        546,
+        398,
+        587
+      ],
+      "face_width": 130,
+      "teeth": false,
+      "shot": "car_final",
+      "min_red": 50,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "elder",
+      "start": 56.733333333333334,
+      "end": 59.5,
+      "roi": [
+        157,
+        694,
+        255,
+        761
+      ],
+      "face_width": 180,
+      "teeth": false,
+      "shot": "car_final",
+      "min_red": 65,
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014
+    }
+  ]
+}

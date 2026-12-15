@@ -1,0 +1,85 @@
+{
+  "id": "language-tr",
+  "title": "Selam diyaloğu · TR",
+  "mode": "scene-timeline",
+  "language": "tr",
+  "duration": 9.2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "source": "outputs/language-tr/dialogue.wav",
+  "transcript": "outputs/language-tr/transcript.json",
+  "audio_mode": "new_synthetic_local_tts",
+  "shots": [
+    {
+      "id": "tr-elder",
+      "start": 0,
+      "end": 4.41,
+      "set": "fence",
+      "actors": [
+        {
+          "id": "elder",
+          "position": [
+            362,
+            1250
+          ],
+          "scale": 1.36,
+          "pose": {
+            "right": "chest",
+            "look": 1,
+            "angry": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tr-spiky",
+      "start": 4.41,
+      "end": 9.2,
+      "set": "fence",
+      "actors": [
+        {
+          "id": "spiky",
+          "position": [
+            405,
+            1220
+          ],
+          "scale": 1.01,
+          "pose": {
+            "left": "up",
+            "look": -0.6,
+            "leftMotion": {
+              "from": "rest",
+              "start": 4.41,
+              "end": 4.96
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "speakers": [
+    {
+      "start": 0.25,
+      "end": 4.01,
+      "id": "elder"
+    },
+    {
+      "start": 4.41,
+      "end": 8.83,
+      "id": "spiky"
+    }
+  ],
+  "review_times": [
+    0.7,
+    3.81,
+    5.11,
+    8.6
+  ],
+  "review_status": "prototype_not_accepted",
+  "known_limits": [
+    "Synthetic voices differ from reference performance",
+    "Grapheme mouth approximation; not phoneme forced alignment",
+    "Listening review pending"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "method": "local ASR + scripted text comparison; no phoneme alignment",
+  "segments": [
+    {
+      "start": 0.25,
+      "end": 5.51,
+      "text": "Peace be upon you. My friend, won't you even accept God's greeting?",
+      "words": [
+        {
+          "start": 0.25,
+          "end": 0.73,
+          "word": " Peace",
+          "probability": 0.8294892907142639
+        },
+        {
+          "start": 0.73,
+          "end": 0.95,
+          "word": " be",
+          "probability": 0.9789637327194214
+        },
+        {
+          "start": 0.95,
+          "end": 1.19,
+          "word": " upon",
+          "probability": 0.9985097050666809
+        },
+        {
+          "start": 1.19,
+          "end": 1.55,
+          "word": " you,",
+          "probability": 0.9537441730499268
+        },
+        {
+          "start": 1.95,
+          "end": 2.0700000000000003,
+          "word": " my",
+          "probability": 0.931818425655365
+        },
+        {
+          "start": 2.0700000000000003,
+          "end": 2.45,
+          "word": " friend.",
+          "probability": 0.9818553924560547
+        },
+        {
+          "start": 2.91,
+          "end": 3.35,
+          "word": " Won't",
+          "probability": 0.9404540061950684
+        },
+        {
+          "start": 3.35,
+          "end": 3.53,
+          "word": " you",
+          "probability": 0.9880788922309875
+        },
+        {
+          "start": 3.53,
+          "end": 3.91,
+          "word": " even",
+          "probability": 0.9955227375030518
+        },
+        {
+          "start": 3.91,
+          "end": 4.43,
+          "word": " accept",
+          "probability": 0.9752874374389648
+        },
+        {
+          "start": 4.43,
+          "end": 5.01,
+          "word": " God's",
+          "probability": 0.9957868456840515
+        },
+        {
+          "start": 5.01,
+          "end": 5.33,
+          "word": " greeting?",
+          "probability": 0.9605109691619873
+        }
+      ]
+    },
+    {
+      "start": 5.91,
+      "end": 9.99,
+      "text": "Why bring someone else's greeting? Don't you have one of your own?",
+      "words": [
+        {
+          "start": 5.91,
+          "end": 6.25,
+          "word": " Why",
+          "probability": 0.804339587688446
+        },
+        {
+          "start": 6.25,
+          "end": 6.61,
+          "word": " bring",
+          "probability": 0.9830492734909058
+        },
+        {
+          "start": 6.61,
+          "end": 6.93,
+          "word": " someone",
+          "probability": 0.9957956075668335
+        },
+        {
+          "start": 6.93,
+          "end": 7.390000000000001,
+          "word": " else's",
+          "probability": 0.985540360212326
+        },
+        {
+          "start": 7.390000000000001,
+          "end": 7.73,
+          "word": " greeting?",
+          "probability": 0.9828323721885681
+        },
+        {
+          "start": 8.25,
+          "end": 8.69,
+          "word": " Don't",
+          "probability": 0.9884369373321533
+        },
+        {
+          "start": 8.69,
+          "end": 8.77,
+          "word": " you",
+          "probability": 0.9975486397743225
+        },
+        {
+          "start": 8.77,
+          "end": 8.97,
+          "word": " have",
+          "probability": 0.999077320098877
+        },
+        {
+          "start": 8.97,
+          "end": 9.21,
+          "word": " one",
+          "probability": 0.9961428046226501
+        },
+        {
+          "start": 9.21,
+          "end": 9.35,
+          "word": " of",
+          "probability": 0.9971691966056824
+        },
+        {
+          "start": 9.35,
+          "end": 9.51,
+          "word": " your",
+          "probability": 0.997658371925354
+        },
+        {
+          "start": 9.51,
+          "end": 9.81,
+          "word": " own?",
+          "probability": 0.999553382396698
+        }
+      ]
+    }
+  ]
+}

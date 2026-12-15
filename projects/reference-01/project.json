@@ -1,0 +1,791 @@
+{
+  "id": "reference-01",
+  "title": "Yılan bahçesi — referans yeniden üretimi",
+  "reference": 1,
+  "language": "tr",
+  "duration": 59.5,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "source": "references/reference-01.mp4",
+  "transcript": "analysis/references/ref01/transcript.json",
+  "audio_mode": "original_user_supplied_reference",
+  "captions": false,
+  "shots": [
+    {
+      "id": "arrival",
+      "start": 0,
+      "end": 4.266666666666667,
+      "set": "fence"
+    },
+    {
+      "id": "reply",
+      "start": 4.266666666666667,
+      "end": 8.733333333333333,
+      "set": "fence"
+    },
+    {
+      "id": "pair",
+      "start": 8.733333333333333,
+      "end": 14.266666666666667,
+      "set": "jars"
+    },
+    {
+      "id": "elder",
+      "start": 14.266666666666667,
+      "end": 18.5,
+      "set": "fence"
+    },
+    {
+      "id": "question",
+      "start": 18.5,
+      "end": 22.9,
+      "set": "fence"
+    },
+    {
+      "id": "snakes",
+      "start": 22.9,
+      "end": 30.933333333333334,
+      "set": "fence"
+    },
+    {
+      "id": "taunt",
+      "start": 30.933333333333334,
+      "end": 35.06666666666667,
+      "set": "fence"
+    },
+    {
+      "id": "leave",
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "set": "jars"
+    },
+    {
+      "id": "car_exterior",
+      "start": 40.43333333333333,
+      "end": 45.0,
+      "set": "fence"
+    },
+    {
+      "id": "car",
+      "start": 45.0,
+      "end": 46.2,
+      "set": "car"
+    },
+    {
+      "id": "car_spiky",
+      "start": 46.2,
+      "end": 48.9,
+      "set": "car"
+    },
+    {
+      "id": "car_elder",
+      "start": 48.9,
+      "end": 51.8,
+      "set": "car"
+    },
+    {
+      "id": "prayer",
+      "start": 51.8,
+      "end": 56.733333333333334,
+      "set": "car"
+    },
+    {
+      "id": "car_final",
+      "start": 56.733333333333334,
+      "end": 59.5,
+      "set": "car"
+    }
+  ],
+  "speakers": [
+    {
+      "start": 0,
+      "end": 4.266666666666667,
+      "id": "elder"
+    },
+    {
+      "start": 4.266666666666667,
+      "end": 8.733333333333333,
+      "id": "spiky"
+    },
+    {
+      "start": 8.733333333333333,
+      "end": 11.15,
+      "id": "elder"
+    },
+    {
+      "start": 11.15,
+      "end": 14.266666666666667,
+      "id": "youth"
+    },
+    {
+      "start": 14.266666666666667,
+      "end": 22.9,
+      "id": "elder"
+    },
+    {
+      "start": 22.9,
+      "end": 35.06666666666667,
+      "id": "spiky"
+    },
+    {
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "id": "elder"
+    },
+    {
+      "start": 40.43333333333333,
+      "end": 45,
+      "id": "youth"
+    },
+    {
+      "start": 45,
+      "end": 46.2,
+      "id": "elder"
+    },
+    {
+      "start": 46.2,
+      "end": 48.9,
+      "id": "spiky"
+    },
+    {
+      "start": 48.9,
+      "end": 56.733333333333334,
+      "id": "elder"
+    },
+    {
+      "start": 56.733333333333334,
+      "end": 58,
+      "id": "spiky"
+    },
+    {
+      "start": 58,
+      "end": 59.5,
+      "id": "elder"
+    }
+  ],
+  "review_times": [
+    0.5,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    33,
+    38,
+    42,
+    45.5,
+    47,
+    50.5,
+    55,
+    58.5
+  ],
+  "review_status": "motion_v2_sampled_visual_review_quality_equivalence_unconfirmed",
+  "known_limits": [
+    "Word transcript includes recognition errors",
+    "Mouth shapes approximate graphemes; no forced phoneme alignment",
+    "No full listening review",
+    "Source cut frames detected and visually reviewed; redraw is not pixel-identical",
+    "Some character proportions and high raised-arm poses differ from source"
+  ],
+  "revision": "motion-v2",
+  "cut_detection": "Adjacent frame difference at 30fps, reviewed against contact sheets; not audio alignment.",
+  "acting": [
+    {
+      "actor": "elder",
+      "start": 0,
+      "end": 4.266666666666667,
+      "pose": {
+        "right": "up",
+        "rightMotion": {
+          "from": "rest",
+          "start": 0.5,
+          "end": 0.82
+        }
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 0,
+            "value": 1
+          },
+          {
+            "t": 2.2,
+            "value": 1
+          },
+          {
+            "t": 2.45,
+            "value": -0.2
+          },
+          {
+            "t": 3.4,
+            "value": 1
+          }
+        ],
+        "browAngle": [
+          {
+            "t": 0,
+            "value": 0.2
+          },
+          {
+            "t": 1,
+            "value": 0.6
+          },
+          {
+            "t": 3.7,
+            "value": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "actor": "spiky",
+      "start": 4.266666666666667,
+      "end": 8.733333333333333,
+      "pose": {},
+      "tracks": {
+        "headTilt": [
+          {
+            "t": 4.267,
+            "value": 0
+          },
+          {
+            "t": 4.6,
+            "value": 0.025
+          },
+          {
+            "t": 5.03,
+            "value": -0.035
+          },
+          {
+            "t": 5.3,
+            "value": 0
+          },
+          {
+            "t": 7.2,
+            "value": 0
+          },
+          {
+            "t": 7.45,
+            "value": -0.035
+          },
+          {
+            "t": 7.8,
+            "value": 0
+          }
+        ],
+        "look": [
+          {
+            "t": 4.267,
+            "value": -0.5
+          },
+          {
+            "t": 6,
+            "value": -0.5
+          },
+          {
+            "t": 6.2,
+            "value": 0
+          },
+          {
+            "t": 8,
+            "value": 0
+          }
+        ],
+        "browRaise": [
+          {
+            "t": 4.267,
+            "value": 0
+          },
+          {
+            "t": 4.75,
+            "value": 0.4
+          },
+          {
+            "t": 5.4,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "youth",
+      "start": 11.15,
+      "end": 14.266666666666667,
+      "pose": {
+        "right": "up",
+        "rightMotion": {
+          "from": "rest",
+          "start": 11.3,
+          "end": 11.7
+        }
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 11.15,
+            "value": -1
+          },
+          {
+            "t": 13.4,
+            "value": -1
+          },
+          {
+            "t": 13.7,
+            "value": 0
+          }
+        ],
+        "smile": [
+          {
+            "t": 11.15,
+            "value": 0.1
+          },
+          {
+            "t": 12,
+            "value": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "actor": "elder",
+      "start": 14.266666666666667,
+      "end": 18.5,
+      "pose": {
+        "left": "cross",
+        "right": "cross",
+        "smile": -0.5
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 14.267,
+            "value": 0
+          },
+          {
+            "t": 16.3,
+            "value": 0
+          },
+          {
+            "t": 16.55,
+            "value": 1
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 14.267,
+            "value": -0.015
+          },
+          {
+            "t": 16.6,
+            "value": -0.015
+          },
+          {
+            "t": 17,
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    {
+      "actor": "spiky",
+      "start": 22.9,
+      "end": 30.933333333333334,
+      "pose": {
+        "right": "point",
+        "rightMotion": {
+          "from": "rest",
+          "start": 22.9,
+          "end": 23.22
+        }
+      },
+      "tracks": {
+        "lookY": [
+          {
+            "t": 22.9,
+            "value": 0
+          },
+          {
+            "t": 24,
+            "value": 0
+          },
+          {
+            "t": 26.4,
+            "value": 0.55
+          },
+          {
+            "t": 28.5,
+            "value": 1
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 22.9,
+            "value": 0
+          },
+          {
+            "t": 25,
+            "value": 0
+          },
+          {
+            "t": 25.3,
+            "value": 0.04
+          },
+          {
+            "t": 28,
+            "value": 0.04
+          },
+          {
+            "t": 28.5,
+            "value": 0.08
+          }
+        ],
+        "rightY": [
+          {
+            "t": 22.9,
+            "value": -444
+          },
+          {
+            "t": 26.3,
+            "value": -444
+          },
+          {
+            "t": 26.6,
+            "value": -418
+          },
+          {
+            "t": 28.3,
+            "value": -418
+          },
+          {
+            "t": 28.6,
+            "value": -393
+          }
+        ]
+      }
+    },
+    {
+      "actor": "spiky",
+      "start": 30.933333333333334,
+      "end": 35.06666666666667,
+      "pose": {
+        "left": "open",
+        "leftHand": "fist"
+      },
+      "tracks": {
+        "leftY": [
+          {
+            "t": 30.934,
+            "value": -408
+          },
+          {
+            "t": 31.25,
+            "value": -480
+          },
+          {
+            "t": 31.55,
+            "value": -408
+          },
+          {
+            "t": 32.1,
+            "value": -480
+          },
+          {
+            "t": 32.4,
+            "value": -408
+          },
+          {
+            "t": 33,
+            "value": -480
+          },
+          {
+            "t": 33.3,
+            "value": -408
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 30.934,
+            "value": 0
+          },
+          {
+            "t": 31.3,
+            "value": -0.04
+          },
+          {
+            "t": 31.7,
+            "value": 0
+          },
+          {
+            "t": 32.3,
+            "value": -0.04
+          },
+          {
+            "t": 32.7,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "elder",
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "pose": {},
+      "tracks": {
+        "look": [
+          {
+            "t": 35.067,
+            "value": 1
+          },
+          {
+            "t": 38.3,
+            "value": 1
+          },
+          {
+            "t": 38.6,
+            "value": -0.2
+          }
+        ],
+        "smile": [
+          {
+            "t": 35.067,
+            "value": -0.7
+          },
+          {
+            "t": 40,
+            "value": -0.7
+          }
+        ]
+      }
+    },
+    {
+      "actor": "youth",
+      "start": 35.06666666666667,
+      "end": 40.43333333333333,
+      "pose": {
+        "left": "open",
+        "right": "open"
+      },
+      "tracks": {
+        "worry": [
+          {
+            "t": 35.067,
+            "value": 0
+          },
+          {
+            "t": 37,
+            "value": 0.8
+          },
+          {
+            "t": 39,
+            "value": 0.6
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 35.067,
+            "value": 0
+          },
+          {
+            "t": 37.4,
+            "value": -0.04
+          },
+          {
+            "t": 38,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "elder",
+      "start": 48.9,
+      "end": 51.8,
+      "pose": {
+        "left": "open",
+        "leftHand": "fist",
+        "right": "raised",
+        "rightMotion": {
+          "from": "rest",
+          "start": 49.85,
+          "end": 50.25
+        }
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 48.9,
+            "value": 1
+          },
+          {
+            "t": 50.3,
+            "value": 1
+          },
+          {
+            "t": 51.3,
+            "value": 1
+          }
+        ],
+        "leftY": [
+          {
+            "t": 48.9,
+            "value": -350
+          },
+          {
+            "t": 49.2,
+            "value": -440
+          },
+          {
+            "t": 51.8,
+            "value": -440
+          }
+        ],
+        "browAngle": [
+          {
+            "t": 48.9,
+            "value": 0.5
+          },
+          {
+            "t": 51.8,
+            "value": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "actor": "elder",
+      "start": 51.8,
+      "end": 56.733333333333334,
+      "pose": {
+        "left": "plead",
+        "right": "plead",
+        "smile": -0.7,
+        "leftHand": "cupped",
+        "rightHand": "cupped",
+        "leftAngle": 0,
+        "rightAngle": 0
+      },
+      "tracks": {
+        "lookY": [
+          {
+            "t": 51.8,
+            "value": -0.8
+          },
+          {
+            "t": 54,
+            "value": -0.8
+          },
+          {
+            "t": 55.6,
+            "value": -0.3
+          }
+        ],
+        "worry": [
+          {
+            "t": 51.8,
+            "value": 0.6
+          },
+          {
+            "t": 56.7,
+            "value": 0.6
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 51.8,
+            "value": 0
+          },
+          {
+            "t": 53.8,
+            "value": -0.02
+          },
+          {
+            "t": 54.1,
+            "value": 0
+          }
+        ],
+        "leftX": [
+          {
+            "t": 51.8,
+            "value": -260
+          },
+          {
+            "t": 53.7333333,
+            "value": -260
+          },
+          {
+            "t": 53.9666667,
+            "value": -202
+          }
+        ],
+        "leftY": [
+          {
+            "t": 51.8,
+            "value": -280
+          },
+          {
+            "t": 53.7333333,
+            "value": -280
+          },
+          {
+            "t": 53.9666667,
+            "value": -389
+          }
+        ],
+        "rightX": [
+          {
+            "t": 51.8,
+            "value": 260
+          },
+          {
+            "t": 53.7333333,
+            "value": 260
+          },
+          {
+            "t": 53.9666667,
+            "value": 209
+          }
+        ],
+        "rightY": [
+          {
+            "t": 51.8,
+            "value": -280
+          },
+          {
+            "t": 53.7333333,
+            "value": -280
+          },
+          {
+            "t": 53.9666667,
+            "value": -389
+          }
+        ]
+      }
+    },
+    {
+      "actor": "spiky",
+      "start": 0,
+      "end": 59.5,
+      "pose": {
+        "smile": 1,
+        "browAngle": -0.35,
+        "lidLeft": 0.1,
+        "lidRight": 0.04
+      },
+      "tracks": {}
+    }
+  ],
+  "lip_sync": {
+    "mode": "reference-measured",
+    "config": "projects/reference-01/lip-reference.json"
+  },
+  "actions": {
+    "carCharm": {
+      "period": 1.9627085377821392,
+      "rightPeak": 53.50555775600276,
+      "amplitude": 43.61626923651243
+    }
+  }
+}

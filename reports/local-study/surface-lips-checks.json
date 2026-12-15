@@ -1,0 +1,4964 @@
+{
+  "revision": "v7",
+  "project_keys": {
+    "reference-01": "86d4994c0926dffa61b484faf5abf7f1d23a6fd0bffd16a2f1fdd285f379b880",
+    "reference-02": "5cbb9d97daa4d786b19eae5682d4f90de0021c80921f3176e3695116e2871eb3"
+  },
+  "reviewed_on": "2026-12-06",
+  "renderer_sha256": "c846ef43034301ca98a323c8be5cfa8d9a51f21243ce5dbdc1ea0235b3d27214",
+  "method": "Assistant source-crop labels: development and regression are not held out. Additional timestamps were visually labeled before predictions; other regression examples subsequently guided small detector refinements, so this is not an independent held-out test. Binary mouth states, not phoneme alignment or general quality score.",
+  "summaries": [
+    {
+      "group": "development-v3",
+      "samples": 245,
+      "v6_agreement": 245,
+      "v7_agreement": 245,
+      "painted_samples": 245,
+      "painted_agreement": 245,
+      "mismatches": []
+    },
+    {
+      "group": "regression-v4",
+      "samples": 195,
+      "v6_agreement": 195,
+      "v7_agreement": 195,
+      "painted_samples": 195,
+      "painted_agreement": 195,
+      "mismatches": []
+    },
+    {
+      "group": "fresh-v4",
+      "samples": 39,
+      "v6_agreement": 39,
+      "v7_agreement": 39,
+      "painted_samples": 39,
+      "painted_agreement": 39,
+      "mismatches": []
+    }
+  ],
+  "original_two_regressions": [
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 135,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2265,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    }
+  ],
+  "jaw_checks": [
+    {
+      "project": "reference-01",
+      "measured_open_mouths": 1422,
+      "outside_jaw": 0
+    },
+    {
+      "project": "reference-02",
+      "measured_open_mouths": 2634,
+      "outside_jaw": 0
+    }
+  ],
+  "texture_stability": [
+    {
+      "project": "reference-01",
+      "same_frame_after_full_film_seek": true,
+      "profile": "bold",
+      "inkCache": 2401,
+      "paintCache": 99,
+      "temporalSeed": false
+    },
+    {
+      "project": "reference-02",
+      "same_frame_after_full_film_seek": true,
+      "profile": "paper",
+      "inkCache": 2401,
+      "paintCache": 259,
+      "temporalSeed": false
+    }
+  ],
+  "final_encoded_crops": 9,
+  "results": [
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 150,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 180,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 210,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 240,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 690,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 720,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 750,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 780,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 810,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 840,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 870,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 900,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 930,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 960,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 990,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1020,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1050,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1410,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1440,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 0,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 30,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 60,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 90,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 120,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 270,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 300,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 330,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 360,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 390,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 420,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 450,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 480,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 510,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 540,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 570,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 600,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 630,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 660,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1080,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1110,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1140,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1170,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1200,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1350,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1380,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1470,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1500,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 270,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 300,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 330,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 360,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 390,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 420,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1080,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1110,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1140,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1170,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1200,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1350,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1380,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 135,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 165,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 195,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 225,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 255,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 705,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 855,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 15,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 45,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 105,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 315,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 405,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 525,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 675,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1125,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1485,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 142,
+      "requested_time": 4.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 158,
+      "requested_time": 5.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 172,
+      "requested_time": 5.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 188,
+      "requested_time": 6.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 202,
+      "requested_time": 6.75,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 218,
+      "requested_time": 7.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 232,
+      "requested_time": 7.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 248,
+      "requested_time": 8.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 698,
+      "requested_time": 23.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 772,
+      "requested_time": 25.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 848,
+      "requested_time": 28.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 938,
+      "requested_time": 31.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1042,
+      "requested_time": 34.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1418,
+      "requested_time": 47.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1448,
+      "requested_time": 48.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 8,
+      "requested_time": 0.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 68,
+      "requested_time": 2.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 278,
+      "requested_time": 9.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 322,
+      "requested_time": 10.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 398,
+      "requested_time": 13.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 458,
+      "requested_time": 15.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 518,
+      "requested_time": 17.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 592,
+      "requested_time": 19.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1118,
+      "requested_time": 37.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1478,
+      "requested_time": 49.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1628,
+      "requested_time": 54.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 338,
+      "requested_time": 11.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 382,
+      "requested_time": 12.75,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1132,
+      "requested_time": 37.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1178,
+      "requested_time": 39.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 219,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1360,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 537,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 618,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 796,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 283,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1503,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1771,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1093,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1043,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1581,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 327,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1450,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1370,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 53,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1732,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1189,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1755,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1400,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 855,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 606,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1506,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 95,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 771,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 355,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1364,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 455,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1603,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 227,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 955,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 275,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1747,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1153,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1400,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1365,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1109,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1776,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1721,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 46,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1152,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1366,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1522,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1684,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1723,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1088,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 401,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 183,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1373,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1441,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 954,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 614,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 458,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1076,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1746,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 769,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 304,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 33,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 187,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1454,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 0,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 30,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 60,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 90,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 120,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 150,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 180,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 210,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 660,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 690,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 720,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 0,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 30,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 60,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 90,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 120,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 150,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 180,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 210,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 270,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 300,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 330,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 360,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 390,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 420,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 450,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 480,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 510,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 660,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 690,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 720,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1080,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1110,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1140,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1170,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1200,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1230,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1260,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1290,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1320,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1800,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1830,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1860,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1890,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1920,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1950,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1980,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2040,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2070,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2100,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2130,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2160,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2190,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2220,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2250,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2280,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2310,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2580,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2610,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2640,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2670,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2730,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2760,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2790,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2820,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2850,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2880,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2910,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2940,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2970,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3000,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3030,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3060,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3090,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 120,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 150,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 180,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 210,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 240,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 120,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 150,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 180,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 210,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 330,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 360,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 390,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 420,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 450,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 480,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 510,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 540,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 570,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 600,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 630,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 750,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 780,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 840,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 870,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 900,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1080,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1110,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1140,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1170,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1200,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1230,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1260,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1290,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1320,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1350,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1380,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1410,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1440,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1470,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1500,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1530,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1560,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1590,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1620,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1650,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1800,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1830,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1860,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1890,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1920,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1950,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1980,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2010,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2040,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2070,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2100,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2130,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2160,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2190,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2220,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2250,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2280,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2310,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2340,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2370,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2400,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2580,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2610,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2640,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2670,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2700,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2730,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2760,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2790,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2820,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2850,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2880,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2910,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2940,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2970,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3000,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3030,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3060,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3090,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3120,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3150,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1080,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1110,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1140,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1170,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1200,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1230,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1260,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1290,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1320,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1530,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1560,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1590,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1620,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1650,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1680,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1710,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1740,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1770,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1800,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1830,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1860,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1890,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1920,
+      "open": false,
+      "group": "development-v3",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1950,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1980,
+      "open": true,
+      "group": "development-v3",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 15,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 45,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 105,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 225,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 285,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1245,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1815,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2265,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2835,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2955,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 465,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 555,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 885,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1365,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1425,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1515,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1575,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1965,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2145,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2625,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1215,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1275,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1725,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1755,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 338,
+      "requested_time": 11.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 428,
+      "requested_time": 14.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 548,
+      "requested_time": 18.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 608,
+      "requested_time": 20.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 878,
+      "requested_time": 29.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1342,
+      "requested_time": 44.75,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1358,
+      "requested_time": 45.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1388,
+      "requested_time": 46.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1418,
+      "requested_time": 47.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1448,
+      "requested_time": 48.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1522,
+      "requested_time": 50.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1598,
+      "requested_time": 53.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1808,
+      "requested_time": 60.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2138,
+      "requested_time": 71.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2228,
+      "requested_time": 74.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2378,
+      "requested_time": 79.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2588,
+      "requested_time": 86.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2648,
+      "requested_time": 88.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2828,
+      "requested_time": 94.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2932,
+      "requested_time": 97.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3038,
+      "requested_time": 101.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 38,
+      "requested_time": 1.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 82,
+      "requested_time": 2.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 218,
+      "requested_time": 7.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1238,
+      "requested_time": 41.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2242,
+      "requested_time": 74.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2258,
+      "requested_time": 75.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2288,
+      "requested_time": 76.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2828,
+      "requested_time": 94.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2948,
+      "requested_time": 98.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1088,
+      "requested_time": 36.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1208,
+      "requested_time": 40.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1298,
+      "requested_time": 43.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1672,
+      "requested_time": 55.75,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1718,
+      "requested_time": 57.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1748,
+      "requested_time": 58.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1868,
+      "requested_time": 62.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 38,
+      "requested_time": 1.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 98,
+      "requested_time": 3.25,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 188,
+      "requested_time": 6.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 728,
+      "requested_time": 24.25,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1849,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2270,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2731,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 138,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1148,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2902,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3105,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2661,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2888,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2727,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 221,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 130,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 560,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 661,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1700,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2156,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1427,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1237,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 96,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2091,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2765,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2727,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 417,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 782,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 657,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 253,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 80,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 357,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3088,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 170,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1341,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2040,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 59,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3057,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 722,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 161,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 376,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1189,
+      "open": true,
+      "group": "regression-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 218,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2130,
+      "open": false,
+      "group": "regression-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2282,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1206,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 215,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 133,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3149,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1749,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2727,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 839,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2965,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1697,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 172,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2577,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2410,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2887,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 799,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 472,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3151,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1242,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1624,
+      "open": true,
+      "group": "fresh-v4",
+      "v6_open": true,
+      "v7_open": true,
+      "painted_open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 139,
+      "open": false,
+      "group": "fresh-v4",
+      "v6_open": false,
+      "v7_open": false,
+      "painted_open": false
+    }
+  ],
+  "reference_quality_matched": false,
+  "human_listening_review": false,
+  "film_sha256": {
+    "reference-01": "eccc4b3206e1125ad5b38bfa9893d8d2ec93f8d79c61089e266521749e13c1e3",
+    "reference-02": "591294d9a3345e8aaddb40f240f143772e97e098e6117511414ee4a0eecfc611"
+  }
+}

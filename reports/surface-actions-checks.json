@@ -1,0 +1,203 @@
+{
+  "renderer_sha256": "c846ef43034301ca98a323c8be5cfa8d9a51f21243ce5dbdc1ea0235b3d27214",
+  "project_keys": {
+    "reference-02": "5cbb9d97daa4d786b19eae5682d4f90de0021c80921f3176e3695116e2871eb3",
+    "reference-01": "86d4994c0926dffa61b484faf5abf7f1d23a6fd0bffd16a2f1fdd285f379b880"
+  },
+  "method": "Action-specific regression using measured source positions and phases, plus decoded MP4 changes. These are fitted examples, not an independent quality score.",
+  "reference_quality_matched": false,
+  "human_listening_review": false,
+  "hands": {
+    "source_samples": 97,
+    "source_frequency_hz": 3.5013,
+    "wrist_x_vs_source_visible_hand_centroid_rmse": 0.5413861722641109,
+    "right_wrist_excursion": 54.11774083783638,
+    "left_wrist_excursion": 54.11774083783638,
+    "contact_events": [
+      {
+        "time": 47.480872617000955,
+        "gap": 0
+      },
+      {
+        "time": 47.76648081966854,
+        "gap": 0
+      },
+      {
+        "time": 48.05208902233612,
+        "gap": 0
+      },
+      {
+        "time": 48.3376972250037,
+        "gap": 0
+      },
+      {
+        "time": 48.62330542767128,
+        "gap": 0
+      },
+      {
+        "time": 48.90891363033886,
+        "gap": 0
+      },
+      {
+        "time": 49.19452183300644,
+        "gap": 0
+      },
+      {
+        "time": 49.48013003567402,
+        "gap": 0
+      },
+      {
+        "time": 49.765738238341605,
+        "gap": 0
+      },
+      {
+        "time": 50.05134644100918,
+        "gap": 0
+      },
+      {
+        "time": 50.33695464367676,
+        "gap": 0
+      }
+    ],
+    "contact_definition": "Front and rear hand overlap anchors in 720x1280 design space; not collision physics."
+  },
+  "chop": {
+    "first_visible_frame": 2830,
+    "frequency_hz": 3,
+    "contact_events": [
+      {
+        "time": 94.5,
+        "gap": 0.0
+      },
+      {
+        "time": 94.83333333333333,
+        "gap": 1.2505552149377763e-12
+      },
+      {
+        "time": 95.16666666666667,
+        "gap": 1.2505552149377763e-12
+      },
+      {
+        "time": 95.5,
+        "gap": 0.0
+      },
+      {
+        "time": 95.83333333333333,
+        "gap": 1.2505552149377763e-12
+      },
+      {
+        "time": 96.16666666666667,
+        "gap": 1.2789769243681803e-12
+      },
+      {
+        "time": 96.5,
+        "gap": 2.842170943040401e-14
+      },
+      {
+        "time": 96.83333333333333,
+        "gap": 1.1937117960769683e-12
+      },
+      {
+        "time": 97.16666666666667,
+        "gap": 1.3073986337985843e-12
+      }
+    ],
+    "blade_excursion_local_pixels": 33.99999999999999,
+    "max_meat_bounce_local_pixels": 7,
+    "source_flash_phase_checked": true,
+    "bubble_absent_before_action": true
+  },
+  "pinch": {
+    "lift_pixels": 244.40520000000004,
+    "wrist_rotation_radians": 1.570796,
+    "raised_wrist": [
+      430,
+      522.5948
+    ]
+  },
+  "charm": {
+    "samples": 74,
+    "period_seconds": 1.9627085377821392,
+    "x_rmse_source_pixels": 0.40019224000905235,
+    "max_cord_length_error": 5.684341886080802e-14
+  },
+  "prayer": {
+    "left_hand_lift": 128.61999428272247,
+    "right_hand_lift": 128.61999428272247
+  },
+  "reusable_timeline_example": true,
+  "encoded_motion": [
+    {
+      "action": "hands",
+      "crop": [
+        250,
+        760,
+        450,
+        865
+      ],
+      "start": 47.3,
+      "end": 50.4,
+      "v4": {
+        "frames": 93,
+        "mean_frame_difference": 0.0016285369197446373,
+        "changing_pairs": 0,
+        "max_frame_difference": 0.023555556312203407
+      },
+      "v7": {
+        "frames": 93,
+        "mean_frame_difference": 23.9826961937158,
+        "changing_pairs": 92,
+        "max_frame_difference": 29.610698699951172
+      },
+      "film_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878"
+    },
+    {
+      "action": "cleaver",
+      "crop": [
+        455,
+        115,
+        580,
+        210
+      ],
+      "start": 95.0,
+      "end": 97.1,
+      "v4": {
+        "frames": 63,
+        "mean_frame_difference": 0.0,
+        "changing_pairs": 0,
+        "max_frame_difference": 0.0
+      },
+      "v7": {
+        "frames": 63,
+        "mean_frame_difference": 21.045322864286362,
+        "changing_pairs": 62,
+        "max_frame_difference": 25.18523597717285
+      },
+      "film_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878"
+    },
+    {
+      "action": "charm",
+      "crop": [
+        480,
+        245,
+        610,
+        340
+      ],
+      "start": 52,
+      "end": 56.5,
+      "v4": {
+        "frames": 135,
+        "mean_frame_difference": 0.0012876910518910458,
+        "changing_pairs": 1,
+        "max_frame_difference": 0.1669095754623413
+      },
+      "v7": {
+        "frames": 135,
+        "mean_frame_difference": 8.93828688215798,
+        "changing_pairs": 133,
+        "max_frame_difference": 13.09811019897461
+      },
+      "film_sha256": "5fc79fc3e1ed602d8742d7d238a325ad9a98b8291cc21074a7fbef6d5bd1ba87"
+    }
+  ]
+}

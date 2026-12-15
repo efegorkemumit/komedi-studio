@@ -1,0 +1,12 @@
+{
+  "deterministic_seek": [
+    "reference-01",
+    "reference-02",
+    "language-tr",
+    "language-en",
+    "language-de"
+  ],
+  "rig_errors": [],
+  "one_hour_timeline_addressing": true,
+  "one_hour_render_tested": false
+}

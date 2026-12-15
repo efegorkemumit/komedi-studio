@@ -1,0 +1,30 @@
+{
+  "mode": "scene-timeline",
+  "duration": 8,
+  "fps": 30,
+  "reference": 2,
+  "shots": [
+    {
+      "id": "el-vurusu",
+      "start": 0,
+      "end": 4,
+      "set": "office",
+      "actors": [{
+        "id": "narrator",
+        "position": [365, 1416],
+        "scale": 1.64,
+        "pose": {
+          "gesture": {"kind": "fist-tap", "start": 0.1, "enterEnd": 0.4, "firstApart": 0.5, "period": 0.2856082}
+        }
+      }]
+    },
+    {
+      "id": "kesme-dusuncesi",
+      "start": 4,
+      "end": 8,
+      "set": "theatre",
+      "actors": [{"id": "blond", "position": [350, 1300], "scale": 1.1, "pose": {"wide": 1, "worry": 1}}],
+      "props": [{"kind": "chopping-thought", "x": 435, "y": 225, "scale": 1.3, "action": {"start": 4.1, "end": 8, "firstContact": 4.3, "period": 0.3333333333}}]
+    }
+  ]
+}

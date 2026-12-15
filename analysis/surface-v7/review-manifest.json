@@ -1,0 +1,108 @@
+{
+  "full_decode": true,
+  "columns": [
+    "v6",
+    "v7"
+  ],
+  "beats": [
+    {
+      "title": "Sivri saç: ayrı ön tutamlar ve ten",
+      "reference": 1,
+      "start": 4.4,
+      "frames": 60,
+      "crop_design_pixels": [
+        180,
+        320,
+        620,
+        820
+      ],
+      "current_sha256": "5fc79fc3e1ed602d8742d7d238a325ad9a98b8291cc21074a7fbef6d5bd1ba87",
+      "baseline_sha256": "dae639027708b4bdca99e85ae2c60a45463cd999906293c10185b2a52703f289"
+    },
+    {
+      "title": "Genç: kıvırcık saç sınırı ve ten",
+      "reference": 1,
+      "start": 11.3,
+      "frames": 60,
+      "crop_design_pixels": [
+        390,
+        500,
+        660,
+        810
+      ],
+      "current_sha256": "5fc79fc3e1ed602d8742d7d238a325ad9a98b8291cc21074a7fbef6d5bd1ba87",
+      "baseline_sha256": "dae639027708b4bdca99e85ae2c60a45463cd999906293c10185b2a52703f289"
+    },
+    {
+      "title": "Anlatıcı: saç çizgisi ve ten dokusu",
+      "reference": 2,
+      "start": 47.233333333333334,
+      "frames": 60,
+      "crop_design_pixels": [
+        130,
+        260,
+        620,
+        700
+      ],
+      "current_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878",
+      "baseline_sha256": "07e42112755e9b7ef21d98fa5558ad8b8299db090b7a1fd0617c4eefc6445e0d"
+    },
+    {
+      "title": "Doktor: ten rengi ve yumuşak doku",
+      "reference": 2,
+      "start": 56.0,
+      "frames": 60,
+      "crop_design_pixels": [
+        140,
+        250,
+        710,
+        760
+      ],
+      "current_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878",
+      "baseline_sha256": "07e42112755e9b7ef21d98fa5558ad8b8299db090b7a1fd0617c4eefc6445e0d"
+    },
+    {
+      "title": "Sarışın: ön saç ve tepe kıvrımı",
+      "reference": 2,
+      "start": 73.4,
+      "frames": 69,
+      "crop_design_pixels": [
+        320,
+        340,
+        720,
+        790
+      ],
+      "current_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878",
+      "baseline_sha256": "07e42112755e9b7ef21d98fa5558ad8b8299db090b7a1fd0617c4eefc6445e0d"
+    },
+    {
+      "title": "Azıcık: parmak boşlukları ve el hareketi",
+      "reference": 2,
+      "start": 90.4,
+      "frames": 84,
+      "crop_design_pixels": [
+        190,
+        420,
+        515,
+        820
+      ],
+      "current_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878",
+      "baseline_sha256": "07e42112755e9b7ef21d98fa5558ad8b8299db090b7a1fd0617c4eefc6445e0d"
+    },
+    {
+      "title": "Azıcık: el yakın planı",
+      "reference": 2,
+      "start": 90.8,
+      "frames": 72,
+      "crop_design_pixels": [
+        380,
+        440,
+        510,
+        585
+      ],
+      "current_sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878",
+      "baseline_sha256": "07e42112755e9b7ef21d98fa5558ad8b8299db090b7a1fd0617c4eefc6445e0d"
+    }
+  ],
+  "human_listening_review": false
+}

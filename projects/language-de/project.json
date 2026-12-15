@@ -1,0 +1,85 @@
+{
+  "id": "language-de",
+  "title": "Selam diyaloğu · DE",
+  "mode": "scene-timeline",
+  "language": "de",
+  "duration": 11.566666666666666,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "source": "outputs/language-de/dialogue.wav",
+  "transcript": "outputs/language-de/transcript.json",
+  "audio_mode": "new_synthetic_local_tts",
+  "shots": [
+    {
+      "id": "de-elder",
+      "start": 0,
+      "end": 6.23,
+      "set": "fence",
+      "actors": [
+        {
+          "id": "elder",
+          "position": [
+            362,
+            1250
+          ],
+          "scale": 1.36,
+          "pose": {
+            "right": "chest",
+            "look": 1,
+            "angry": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "de-spiky",
+      "start": 6.23,
+      "end": 11.566666666666666,
+      "set": "fence",
+      "actors": [
+        {
+          "id": "spiky",
+          "position": [
+            405,
+            1220
+          ],
+          "scale": 1.01,
+          "pose": {
+            "left": "up",
+            "look": -0.6,
+            "leftMotion": {
+              "from": "rest",
+              "start": 6.23,
+              "end": 6.78
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "speakers": [
+    {
+      "start": 0.25,
+      "end": 5.83,
+      "id": "elder"
+    },
+    {
+      "start": 6.23,
+      "end": 11.190000000000001,
+      "id": "spiky"
+    }
+  ],
+  "review_times": [
+    0.7,
+    5.630000000000001,
+    6.930000000000001,
+    10.966666666666667
+  ],
+  "review_status": "prototype_not_accepted",
+  "known_limits": [
+    "Synthetic voices differ from reference performance",
+    "Grapheme mouth approximation; not phoneme forced alignment",
+    "Listening review pending"
+  ]
+}

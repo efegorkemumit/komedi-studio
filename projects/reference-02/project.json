@@ -1,0 +1,1579 @@
+{
+  "id": "reference-02",
+  "title": "Kirve hikâyesi — referans yeniden üretimi",
+  "reference": 2,
+  "language": "tr",
+  "duration": 105.9,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "source": "references/reference-02.mp4",
+  "transcript": "analysis/references/ref02/transcript.json",
+  "audio_mode": "original_user_supplied_reference",
+  "captions": false,
+  "shots": [
+    {
+      "id": "proposal",
+      "start": 0,
+      "end": 3.8,
+      "set": "park"
+    },
+    {
+      "id": "family",
+      "start": 3.8,
+      "end": 7.7,
+      "set": "home"
+    },
+    {
+      "id": "grandfather",
+      "start": 7.7,
+      "end": 9.0,
+      "set": "home"
+    },
+    {
+      "id": "boy",
+      "start": 9.0,
+      "end": 10.066666666666666,
+      "set": "home"
+    },
+    {
+      "id": "terrace_wide",
+      "start": 10.066666666666666,
+      "end": 13.433333333333334,
+      "set": "terrace"
+    },
+    {
+      "id": "terrace_point",
+      "start": 13.433333333333334,
+      "end": 17.366666666666667,
+      "set": "terrace"
+    },
+    {
+      "id": "terrace_close",
+      "start": 17.366666666666667,
+      "end": 21.066666666666666,
+      "set": "terrace_close"
+    },
+    {
+      "id": "couple",
+      "start": 21.066666666666666,
+      "end": 24.6,
+      "set": "terrace"
+    },
+    {
+      "id": "shoulder",
+      "start": 24.6,
+      "end": 30.2,
+      "set": "terrace"
+    },
+    {
+      "id": "hospital",
+      "start": 30.2,
+      "end": 35.3,
+      "set": "hospital"
+    },
+    {
+      "id": "consult",
+      "start": 35.3,
+      "end": 44.4,
+      "set": "office"
+    },
+    {
+      "id": "aside",
+      "start": 44.4,
+      "end": 50.46666666666667,
+      "set": "office"
+    },
+    {
+      "id": "joke",
+      "start": 50.46666666666667,
+      "end": 55.666666666666664,
+      "set": "office"
+    },
+    {
+      "id": "doctor_close",
+      "start": 55.666666666666664,
+      "end": 58.0,
+      "set": "office"
+    },
+    {
+      "id": "doctor_reply",
+      "start": 58.0,
+      "end": 59.9,
+      "set": "office"
+    },
+    {
+      "id": "friends",
+      "start": 59.9,
+      "end": 66.6,
+      "set": "office"
+    },
+    {
+      "id": "operation",
+      "start": 66.6,
+      "end": 72.9,
+      "set": "theatre"
+    },
+    {
+      "id": "bed_close",
+      "start": 72.9,
+      "end": 77.9,
+      "set": "theatre"
+    },
+    {
+      "id": "thinking",
+      "start": 77.9,
+      "end": 81.0,
+      "set": "theatre"
+    },
+    {
+      "id": "peek",
+      "start": 81.0,
+      "end": 85.56666666666666,
+      "set": "theatre"
+    },
+    {
+      "id": "thought",
+      "start": 85.56666666666666,
+      "end": 90.4,
+      "set": "theatre"
+    },
+    {
+      "id": "little_cut",
+      "start": 90.4,
+      "end": 93.2,
+      "set": "theatre"
+    },
+    {
+      "id": "misunderstood",
+      "start": 93.2,
+      "end": 97.2,
+      "set": "theatre"
+    },
+    {
+      "id": "panic",
+      "start": 97.2,
+      "end": 100.26666666666667,
+      "set": "theatre"
+    },
+    {
+      "id": "ending",
+      "start": 100.26666666666667,
+      "end": 105.9,
+      "set": "theatre"
+    }
+  ],
+  "speakers": [
+    {
+      "start": 0,
+      "end": 3.8,
+      "id": "narrator"
+    },
+    {
+      "start": 3.8,
+      "end": 9,
+      "id": "grandfather"
+    },
+    {
+      "start": 9,
+      "end": 10.066666666666666,
+      "id": "blond"
+    },
+    {
+      "start": 10.066666666666666,
+      "end": 24.6,
+      "id": "narrator"
+    },
+    {
+      "start": 24.6,
+      "end": 26.1,
+      "id": "blond"
+    },
+    {
+      "start": 26.1,
+      "end": 39.2,
+      "id": "narrator"
+    },
+    {
+      "start": 39.2,
+      "end": 44.4,
+      "id": "doctor"
+    },
+    {
+      "start": 44.4,
+      "end": 56.6,
+      "id": "narrator"
+    },
+    {
+      "start": 56.6,
+      "end": 59.9,
+      "id": "doctor"
+    },
+    {
+      "start": 59.9,
+      "end": 73.6,
+      "id": "narrator"
+    },
+    {
+      "start": 73.6,
+      "end": 76.1,
+      "id": "blond"
+    },
+    {
+      "start": 76.1,
+      "end": 98,
+      "id": "narrator"
+    },
+    {
+      "start": 98,
+      "end": 100.26666666666667,
+      "id": "blond"
+    },
+    {
+      "start": 100.26666666666667,
+      "end": 105.9,
+      "id": "narrator"
+    }
+  ],
+  "review_times": [
+    0.8,
+    5,
+    8,
+    9.5,
+    15,
+    20,
+    23,
+    28,
+    34,
+    40,
+    45.5,
+    47.5,
+    54,
+    57,
+    60.3,
+    69,
+    75,
+    79,
+    83,
+    89,
+    92,
+    95,
+    99,
+    104
+  ],
+  "review_status": "motion_v2_sampled_visual_review_quality_equivalence_unconfirmed",
+  "known_limits": [
+    "Narration and acted dialogue assignment is authored from sampled frames",
+    "Mixed Turkish/English transcript contains errors",
+    "Same audio is retained for visual comparison; no synthetic voice performance is validated",
+    "Original reference and output rights are not bundled as a public media license",
+    "Source cut frames detected and visually reviewed; redraw is not pixel-identical",
+    "Some character proportions and high raised-arm poses differ from source"
+  ],
+  "revision": "motion-v2",
+  "cut_detection": "Adjacent frame difference at 30fps, reviewed against contact sheets; not audio alignment.",
+  "acting": [
+    {
+      "actor": "blond",
+      "start": 0,
+      "end": 3.8,
+      "pose": {
+        "rightMotion": {
+          "from": "chest",
+          "start": 0.3,
+          "end": 0.8,
+          "control": [
+            225,
+            -110
+          ]
+        }
+      },
+      "tracks": {
+        "headTilt": [
+          {
+            "t": 0,
+            "value": -0.04
+          },
+          {
+            "t": 1,
+            "value": -0.04
+          },
+          {
+            "t": 1.4,
+            "value": 0.04
+          },
+          {
+            "t": 3.8,
+            "value": 0.04
+          }
+        ]
+      }
+    },
+    {
+      "actor": "girl",
+      "start": 0,
+      "end": 3.8,
+      "pose": {
+        "left": "temple",
+        "right": "temple",
+        "smile": 1
+      },
+      "tracks": {
+        "headTilt": [
+          {
+            "t": 0,
+            "value": 0
+          },
+          {
+            "t": 0.7,
+            "value": -0.04
+          },
+          {
+            "t": 1.2,
+            "value": 0
+          }
+        ],
+        "browRaise": [
+          {
+            "t": 0,
+            "value": 0.7
+          },
+          {
+            "t": 3.8,
+            "value": 0.7
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 24.6,
+      "end": 26.85,
+      "pose": {
+        "left": "chest",
+        "right": "chest",
+        "leftMotion": {
+          "from": "rest",
+          "start": 24.65,
+          "end": 24.95
+        },
+        "rightMotion": {
+          "from": "rest",
+          "start": 24.65,
+          "end": 24.95
+        }
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 24.6,
+            "value": 1
+          },
+          {
+            "t": 26.2,
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 26.85,
+      "end": 30.2,
+      "pose": {
+        "left": "rest",
+        "right": "rest",
+        "leftMotion": {
+          "from": "chest",
+          "start": 26.85,
+          "end": 27.15
+        },
+        "rightMotion": {
+          "from": "chest",
+          "start": 26.85,
+          "end": 27.15
+        },
+        "smile": 0.9
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 26.85,
+            "value": 1
+          },
+          {
+            "t": 27.8,
+            "value": 1
+          },
+          {
+            "t": 28.2,
+            "value": 0
+          }
+        ],
+        "blink": [
+          {
+            "t": 26.85,
+            "value": 0
+          },
+          {
+            "t": 27.02,
+            "value": 1
+          },
+          {
+            "t": 27.2,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 27.2,
+      "end": 30.2,
+      "pose": {
+        "right": "chest",
+        "rightMotion": {
+          "start": 27.2,
+          "end": 27.5,
+          "from": "rest"
+        }
+      },
+      "tracks": {
+        "smile": [
+          {
+            "t": 27.2,
+            "value": 0.3
+          },
+          {
+            "t": 28,
+            "value": 0.7
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 27.2,
+            "value": -0.03
+          },
+          {
+            "t": 28,
+            "value": -0.03
+          },
+          {
+            "t": 28.3,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 44.4,
+      "end": 50.46666666666667,
+      "pose": {},
+      "tracks": {
+        "deadpan": [
+          {
+            "t": 44.4,
+            "value": 1
+          },
+          {
+            "t": 46.7,
+            "value": 1
+          },
+          {
+            "t": 47.05,
+            "value": 0.2
+          }
+        ],
+        "look": [
+          {
+            "t": 44.4,
+            "value": 0
+          },
+          {
+            "t": 48.6,
+            "value": 0
+          },
+          {
+            "t": 49,
+            "value": 1
+          }
+        ],
+        "smile": [
+          {
+            "t": 44.4,
+            "value": -0.1
+          },
+          {
+            "t": 46.9,
+            "value": -0.1
+          },
+          {
+            "t": 47.2,
+            "value": 0.5
+          }
+        ],
+        "browAsym": [
+          {
+            "t": 44.4,
+            "value": 0
+          },
+          {
+            "t": 47.2,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 46.9666666667,
+      "end": 50.46666666666667,
+      "pose": {
+        "gesture": {
+          "kind": "fist-tap",
+          "start": 46.9666666667,
+          "firstApart": 47.33806851566717,
+          "period": 0.2856082026675806,
+          "enterEnd": 47.2333333333
+        }
+      },
+      "tracks": {}
+    },
+    {
+      "actor": "narrator",
+      "start": 50.46666666666667,
+      "end": 55.666666666666664,
+      "pose": {},
+      "tracks": {
+        "headTilt": [
+          {
+            "t": 50.467,
+            "value": 0
+          },
+          {
+            "t": 51,
+            "value": 0.08
+          },
+          {
+            "t": 52.3,
+            "value": 0.08
+          },
+          {
+            "t": 52.6,
+            "value": 0.04
+          },
+          {
+            "t": 54.5,
+            "value": 0.04
+          }
+        ],
+        "lookY": [
+          {
+            "t": 50.467,
+            "value": 0
+          },
+          {
+            "t": 51.3,
+            "value": 0.2
+          },
+          {
+            "t": 55,
+            "value": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "actor": "doctor",
+      "start": 55.666666666666664,
+      "end": 58.0,
+      "pose": {
+        "mouth": {
+          "shape": "rest",
+          "open": 0
+        }
+      },
+      "tracks": {
+        "laugh": [
+          {
+            "t": 55.667,
+            "value": 0
+          },
+          {
+            "t": 56.3,
+            "value": 0
+          },
+          {
+            "t": 56.6,
+            "value": 1
+          },
+          {
+            "t": 57.4,
+            "value": 1
+          },
+          {
+            "t": 57.75,
+            "value": 0.5
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 55.667,
+            "value": 0
+          },
+          {
+            "t": 56.5,
+            "value": -0.07
+          },
+          {
+            "t": 56.8,
+            "value": -0.04
+          },
+          {
+            "t": 57.1,
+            "value": -0.08
+          },
+          {
+            "t": 57.4,
+            "value": -0.03
+          }
+        ],
+        "headY": [
+          {
+            "t": 55.667,
+            "value": 0
+          },
+          {
+            "t": 56.55,
+            "value": -3
+          },
+          {
+            "t": 56.7,
+            "value": 1
+          },
+          {
+            "t": 56.9,
+            "value": -3
+          },
+          {
+            "t": 57.1,
+            "value": 1
+          },
+          {
+            "t": 57.3,
+            "value": -3
+          },
+          {
+            "t": 57.5,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "doctor",
+      "start": 58.0,
+      "end": 59.9,
+      "pose": {
+        "left": "point",
+        "right": "rest",
+        "leftHand": "relaxed",
+        "smile": 0.8
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 58,
+            "value": -1
+          },
+          {
+            "t": 59.9,
+            "value": -1
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 59.9,
+      "end": 66.6,
+      "pose": {
+        "left": "rest",
+        "right": "rest",
+        "deadpan": 0,
+        "smile": 0.8
+      },
+      "tracks": {
+        "laugh": [
+          {
+            "t": 59.9,
+            "value": 0.85
+          },
+          {
+            "t": 60.7,
+            "value": 0.85
+          },
+          {
+            "t": 61.1,
+            "value": 0
+          },
+          {
+            "t": 63.4,
+            "value": 0
+          },
+          {
+            "t": 63.6,
+            "value": 0.7
+          },
+          {
+            "t": 63.9,
+            "value": 0
+          }
+        ],
+        "look": [
+          {
+            "t": 59.9,
+            "value": 1
+          },
+          {
+            "t": 61,
+            "value": 1
+          },
+          {
+            "t": 62,
+            "value": 0
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 59.9,
+            "value": -0.03
+          },
+          {
+            "t": 60.3,
+            "value": -0.05
+          },
+          {
+            "t": 60.65,
+            "value": -0.02
+          },
+          {
+            "t": 61,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "doctor",
+      "start": 59.9,
+      "end": 66.6,
+      "pose": {
+        "smile": 1
+      },
+      "tracks": {
+        "laugh": [
+          {
+            "t": 59.9,
+            "value": 1
+          },
+          {
+            "t": 60.8,
+            "value": 1
+          },
+          {
+            "t": 61.1,
+            "value": 0.35
+          },
+          {
+            "t": 62,
+            "value": 0.85
+          },
+          {
+            "t": 62.5,
+            "value": 0
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 59.9,
+            "value": -0.03
+          },
+          {
+            "t": 60.25,
+            "value": 0
+          },
+          {
+            "t": 60.5,
+            "value": -0.03
+          },
+          {
+            "t": 60.85,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 59.9,
+      "end": 66.6,
+      "pose": {
+        "right": "raised",
+        "smile": 0.8
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 59.9,
+            "value": 1
+          },
+          {
+            "t": 63,
+            "value": 1
+          },
+          {
+            "t": 63.4,
+            "value": -0.2
+          },
+          {
+            "t": 64,
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 77.9,
+      "end": 81.0,
+      "pose": {
+        "smile": -0.3
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 77.9,
+            "value": 1
+          },
+          {
+            "t": 78.4,
+            "value": 1
+          },
+          {
+            "t": 79,
+            "value": 0
+          },
+          {
+            "t": 80,
+            "value": 1
+          }
+        ],
+        "browAsym": [
+          {
+            "t": 77.9,
+            "value": 0.6
+          },
+          {
+            "t": 81,
+            "value": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 81.0,
+      "end": 85.56666666666666,
+      "pose": {},
+      "tracks": {
+        "headY": [
+          {
+            "t": 81,
+            "value": 0
+          },
+          {
+            "t": 81.5,
+            "value": 25
+          },
+          {
+            "t": 83.8,
+            "value": 25
+          },
+          {
+            "t": 84.8,
+            "value": 12
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 81,
+            "value": 0
+          },
+          {
+            "t": 81.5,
+            "value": 0.07
+          },
+          {
+            "t": 84,
+            "value": 0.07
+          },
+          {
+            "t": 85.3,
+            "value": 0
+          }
+        ],
+        "lookY": [
+          {
+            "t": 81,
+            "value": 0
+          },
+          {
+            "t": 81.5,
+            "value": 1
+          },
+          {
+            "t": 85.3,
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 85.56666666666666,
+      "end": 93.2,
+      "pose": {
+        "smile": 0.3
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 85.567,
+            "value": -1
+          },
+          {
+            "t": 90.4,
+            "value": -1
+          },
+          {
+            "t": 91.8,
+            "value": -0.3
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 93.2,
+      "end": 97.2,
+      "pose": {
+        "wide": 1,
+        "worry": 1,
+        "shock": 0.38,
+        "smile": -0.4
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 93.2,
+            "value": 0
+          },
+          {
+            "t": 97.2,
+            "value": 0
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 93.2,
+            "value": -0.04
+          },
+          {
+            "t": 94.3,
+            "value": -0.04
+          },
+          {
+            "t": 94.7,
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 97.2,
+      "end": 100.26666666666667,
+      "pose": {
+        "wide": 1,
+        "worry": 1,
+        "shock": 0.95
+      },
+      "tracks": {
+        "panicArm": [
+          {
+            "t": 97.2,
+            "value": 0
+          },
+          {
+            "t": 97.5,
+            "value": 1
+          },
+          {
+            "t": 98.1,
+            "value": 1
+          },
+          {
+            "t": 98.35,
+            "value": 0.86
+          },
+          {
+            "t": 98.55,
+            "value": 1
+          },
+          {
+            "t": 99.2,
+            "value": 1
+          }
+        ],
+        "headTilt": [
+          {
+            "t": 97.2,
+            "value": -0.06
+          },
+          {
+            "t": 97.65,
+            "value": 0.03
+          },
+          {
+            "t": 98,
+            "value": -0.06
+          },
+          {
+            "t": 98.3,
+            "value": 0.02
+          },
+          {
+            "t": 98.6,
+            "value": -0.04
+          },
+          {
+            "t": 99,
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "actor": "blond",
+      "start": 100.26666666666667,
+      "end": 105.9,
+      "pose": {
+        "wide": 0.8,
+        "worry": 0.6,
+        "shock": 0.38,
+        "panicArm": 0
+      },
+      "tracks": {
+        "look": [
+          {
+            "t": 100.267,
+            "value": -1
+          },
+          {
+            "t": 105.9,
+            "value": -1
+          }
+        ]
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 90.4,
+      "end": 93.2,
+      "pose": {
+        "right": "raised",
+        "rightHand": "pinch",
+        "rightAngle": 0
+      },
+      "tracks": {
+        "rightX": [
+          {
+            "t": 90.4,
+            "value": 28
+          },
+          {
+            "t": 90.5,
+            "value": 28
+          },
+          {
+            "t": 90.6,
+            "value": 190
+          },
+          {
+            "t": 90.7,
+            "value": 235
+          },
+          {
+            "t": 90.8,
+            "value": 193
+          }
+        ],
+        "rightY": [
+          {
+            "t": 90.4,
+            "value": -337
+          },
+          {
+            "t": 90.5,
+            "value": -337
+          },
+          {
+            "t": 90.6,
+            "value": -337
+          },
+          {
+            "t": 90.7,
+            "value": -500
+          },
+          {
+            "t": 90.8,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 90.83333333333333,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 90.86666666666666,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 90.9,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 90.93333333333334,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 90.96666666666667,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 91.0,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 91.03333333333333,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 91.06666666666666,
+            "value": -581.4052,
+            "ease": "linear"
+          },
+          {
+            "t": 91.1,
+            "value": -581.8905,
+            "ease": "linear"
+          },
+          {
+            "t": 91.13333333333334,
+            "value": -577.1201,
+            "ease": "linear"
+          },
+          {
+            "t": 91.16666666666667,
+            "value": -573.3743,
+            "ease": "linear"
+          },
+          {
+            "t": 91.2,
+            "value": -571.7158,
+            "ease": "linear"
+          },
+          {
+            "t": 91.23333333333333,
+            "value": -571.7802,
+            "ease": "linear"
+          },
+          {
+            "t": 91.26666666666667,
+            "value": -573.4471,
+            "ease": "linear"
+          },
+          {
+            "t": 91.3,
+            "value": -576.7293,
+            "ease": "linear"
+          },
+          {
+            "t": 91.33333333333333,
+            "value": -580.9594,
+            "ease": "linear"
+          },
+          {
+            "t": 91.36666666666666,
+            "value": -585.6181,
+            "ease": "linear"
+          },
+          {
+            "t": 91.4,
+            "value": -589.7046,
+            "ease": "linear"
+          },
+          {
+            "t": 91.43333333333334,
+            "value": -591.46,
+            "ease": "linear"
+          },
+          {
+            "t": 91.46666666666667,
+            "value": -591.0953,
+            "ease": "linear"
+          },
+          {
+            "t": 91.5,
+            "value": -588.4405,
+            "ease": "linear"
+          },
+          {
+            "t": 91.53333333333333,
+            "value": -584.6581,
+            "ease": "linear"
+          },
+          {
+            "t": 91.56666666666666,
+            "value": -579.5095,
+            "ease": "linear"
+          },
+          {
+            "t": 91.6,
+            "value": -575.7,
+            "ease": "linear"
+          },
+          {
+            "t": 91.63333333333334,
+            "value": -572.6148,
+            "ease": "linear"
+          },
+          {
+            "t": 91.66666666666667,
+            "value": -571.5275,
+            "ease": "linear"
+          },
+          {
+            "t": 91.7,
+            "value": -572.5409,
+            "ease": "linear"
+          },
+          {
+            "t": 91.73333333333333,
+            "value": -575.16,
+            "ease": "linear"
+          },
+          {
+            "t": 91.76666666666667,
+            "value": -579.5858,
+            "ease": "linear"
+          },
+          {
+            "t": 91.8,
+            "value": -583.9981,
+            "ease": "linear"
+          },
+          {
+            "t": 91.83333333333333,
+            "value": -588.2369,
+            "ease": "linear"
+          },
+          {
+            "t": 91.86666666666666,
+            "value": -590.967,
+            "ease": "linear"
+          },
+          {
+            "t": 91.9,
+            "value": -591.4031,
+            "ease": "linear"
+          },
+          {
+            "t": 91.93333333333334,
+            "value": -589.8675,
+            "ease": "linear"
+          },
+          {
+            "t": 91.96666666666667,
+            "value": -586.5722,
+            "ease": "linear"
+          },
+          {
+            "t": 92.0,
+            "value": -581.5004,
+            "ease": "linear"
+          },
+          {
+            "t": 92.03333333333333,
+            "value": -576.9933,
+            "ease": "linear"
+          },
+          {
+            "t": 92.06666666666666,
+            "value": -573.2988,
+            "ease": "linear"
+          },
+          {
+            "t": 92.1,
+            "value": -571.654,
+            "ease": "linear"
+          },
+          {
+            "t": 92.13333333333334,
+            "value": -571.654,
+            "ease": "linear"
+          },
+          {
+            "t": 92.16666666666667,
+            "value": -573.8194,
+            "ease": "linear"
+          },
+          {
+            "t": 92.2,
+            "value": -577.6749,
+            "ease": "linear"
+          },
+          {
+            "t": 92.23333333333333,
+            "value": -582.2176,
+            "ease": "linear"
+          },
+          {
+            "t": 92.26666666666667,
+            "value": -586.79,
+            "ease": "linear"
+          },
+          {
+            "t": 92.3,
+            "value": -590.2619,
+            "ease": "linear"
+          },
+          {
+            "t": 92.33333333333333,
+            "value": -591.8002,
+            "ease": "linear"
+          },
+          {
+            "t": 92.36666666666666,
+            "value": -591.3372,
+            "ease": "linear"
+          },
+          {
+            "t": 92.4,
+            "value": -588.5288,
+            "ease": "linear"
+          },
+          {
+            "t": 92.43333333333334,
+            "value": -584.3982,
+            "ease": "linear"
+          },
+          {
+            "t": 92.46666666666667,
+            "value": -579.6927,
+            "ease": "linear"
+          },
+          {
+            "t": 92.5,
+            "value": -574.8442,
+            "ease": "linear"
+          },
+          {
+            "t": 92.53333333333333,
+            "value": -572.1187,
+            "ease": "linear"
+          },
+          {
+            "t": 92.56666666666666,
+            "value": -570.9794,
+            "ease": "linear"
+          },
+          {
+            "t": 92.6,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.63333333333334,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.66666666666667,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.7,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.73333333333333,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.76666666666667,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.8,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.83333333333333,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.86666666666666,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.9,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.93333333333334,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 92.96666666666667,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.0,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.03333333333333,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.06666666666666,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.1,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.13333333333334,
+            "value": -581.4929,
+            "ease": "linear"
+          },
+          {
+            "t": 93.16666666666667,
+            "value": -581.4929,
+            "ease": "linear"
+          }
+        ],
+        "rightBend": [
+          {
+            "t": 90.4,
+            "value": -1
+          },
+          {
+            "t": 90.5,
+            "value": -1
+          },
+          {
+            "t": 90.6,
+            "value": 0
+          },
+          {
+            "t": 90.7,
+            "value": 1
+          }
+        ],
+        "rightAngle": [
+          {
+            "t": 90.4,
+            "value": -1.570796
+          },
+          {
+            "t": 90.53,
+            "value": -1.570796
+          },
+          {
+            "t": 90.8,
+            "value": 0
+          }
+        ]
+      }
+    },
+    {
+      "actor": "doctor",
+      "start": 35.3,
+      "end": 58,
+      "pose": {
+        "rightProp": "pen",
+        "rightTarget": [
+          169,
+          -435
+        ],
+        "rightHand": "grip"
+      }
+    },
+    {
+      "actor": "doctor",
+      "start": 58,
+      "end": 59.9,
+      "pose": {
+        "right": "rest",
+        "rightProp": null
+      }
+    },
+    {
+      "actor": "narrator",
+      "start": 93.2,
+      "end": 97.2,
+      "pose": {
+        "right": "rest",
+        "left": "rest"
+      }
+    }
+  ],
+  "lip_sync": {
+    "mode": "reference-measured",
+    "config": "projects/reference-02/lip-reference.json"
+  },
+  "actions": {
+    "chop": {
+      "start": 94.3,
+      "end": 97.2,
+      "firstContact": 94.5,
+      "period": 0.3333333333333333
+    }
+  }
+}

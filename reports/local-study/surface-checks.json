@@ -1,0 +1,692 @@
+{
+  "revision": "v7",
+  "renderer_sha256": "c846ef43034301ca98a323c8be5cfa8d9a51f21243ce5dbdc1ea0235b3d27214",
+  "project_keys": {
+    "reference-01": "86d4994c0926dffa61b484faf5abf7f1d23a6fd0bffd16a2f1fdd285f379b880",
+    "reference-02": "5cbb9d97daa4d786b19eae5682d4f90de0021c80921f3176e3695116e2871eb3"
+  },
+  "skin": [
+    {
+      "id": "spiky",
+      "source_box": [
+        331,
+        601,
+        347,
+        612
+      ],
+      "current_box": [
+        331,
+        601,
+        347,
+        612
+      ],
+      "source": {
+        "median_rgb": [
+          197.0,
+          141.0,
+          97.0
+        ],
+        "detail_rms": 1.8014615774154663,
+        "broad_rms": 0.8890066146850586,
+        "skin_coverage": 0.9204545454545454
+      },
+      "v6": {
+        "median_rgb": [
+          192.0,
+          138.0,
+          86.0
+        ],
+        "detail_rms": 0.6019443273544312,
+        "broad_rms": 0.4166722893714905,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          197.0,
+          140.0,
+          96.0
+        ],
+        "detail_rms": 0.3986899256706238,
+        "broad_rms": 0.1823834776878357,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 12.449899597988733,
+      "v6_detail_error": 1.1995172500610352,
+      "v6_broad_error": 0.4723343253135681,
+      "v7_rgb_error": 1.4142135623730951,
+      "v7_detail_error": 1.4027716517448425,
+      "v7_broad_error": 0.7066231369972229
+    },
+    {
+      "id": "elder",
+      "source_box": [
+        346,
+        765,
+        376,
+        780
+      ],
+      "current_box": [
+        346,
+        765,
+        376,
+        780
+      ],
+      "source": {
+        "median_rgb": [
+          219.0,
+          160.0,
+          112.0
+        ],
+        "detail_rms": 0.23617306351661682,
+        "broad_rms": 0.4478317201137543,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          209.0,
+          156.0,
+          106.0
+        ],
+        "detail_rms": 0.6985545754432678,
+        "broad_rms": 0.5265126824378967,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          218.0,
+          159.0,
+          111.0
+        ],
+        "detail_rms": 0.5378285646438599,
+        "broad_rms": 0.1759638488292694,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 12.328828005937952,
+      "v6_detail_error": 0.462381511926651,
+      "v6_broad_error": 0.07868096232414246,
+      "v7_rgb_error": 1.7320508075688772,
+      "v7_detail_error": 0.30165550112724304,
+      "v7_broad_error": 0.27186787128448486
+    },
+    {
+      "id": "youth",
+      "source_box": [
+        510,
+        730,
+        530,
+        742
+      ],
+      "current_box": [
+        510,
+        730,
+        530,
+        742
+      ],
+      "source": {
+        "median_rgb": [
+          205.0,
+          144.0,
+          96.0
+        ],
+        "detail_rms": 0.4315090477466583,
+        "broad_rms": 0.5375960469245911,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          208.0,
+          152.0,
+          99.0
+        ],
+        "detail_rms": 0.7571710348129272,
+        "broad_rms": 0.1725129783153534,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          204.0,
+          143.0,
+          96.0
+        ],
+        "detail_rms": 0.5831577181816101,
+        "broad_rms": 0.12338713556528091,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 9.055385138137417,
+      "v6_detail_error": 0.3256619870662689,
+      "v6_broad_error": 0.36508306860923767,
+      "v7_rgb_error": 1.4142135623730951,
+      "v7_detail_error": 0.15164867043495178,
+      "v7_broad_error": 0.41420891135931015
+    },
+    {
+      "id": "narrator",
+      "source_box": [
+        335,
+        616,
+        375,
+        640
+      ],
+      "current_box": [
+        335,
+        616,
+        375,
+        640
+      ],
+      "source": {
+        "median_rgb": [
+          213.0,
+          152.0,
+          103.0
+        ],
+        "detail_rms": 0.3230854272842407,
+        "broad_rms": 0.7351918816566467,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          213.0,
+          165.0,
+          115.0
+        ],
+        "detail_rms": 0.8690817356109619,
+        "broad_rms": 1.6605018377304077,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          212.0,
+          152.0,
+          102.0
+        ],
+        "detail_rms": 0.6453235745429993,
+        "broad_rms": 0.8061769604682922,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 17.69180601295413,
+      "v6_detail_error": 0.5459963083267212,
+      "v6_broad_error": 0.925309956073761,
+      "v7_rgb_error": 1.4142135623730951,
+      "v7_detail_error": 0.32223814725875854,
+      "v7_broad_error": 0.07098507881164551
+    },
+    {
+      "id": "doctor",
+      "source_box": [
+        325,
+        335,
+        400,
+        375
+      ],
+      "current_box": [
+        325,
+        335,
+        400,
+        375
+      ],
+      "source": {
+        "median_rgb": [
+          216.0,
+          160.0,
+          111.0
+        ],
+        "detail_rms": 0.4445933401584625,
+        "broad_rms": 1.1411895751953125,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          215.0,
+          165.0,
+          117.0
+        ],
+        "detail_rms": 0.7061890363693237,
+        "broad_rms": 3.7001116275787354,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          216.0,
+          160.0,
+          111.0
+        ],
+        "detail_rms": 0.387347549200058,
+        "broad_rms": 1.3897175788879395,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 7.874007874011811,
+      "v6_detail_error": 0.2615956962108612,
+      "v6_broad_error": 2.558922052383423,
+      "v7_rgb_error": 0.0,
+      "v7_detail_error": 0.05724579095840454,
+      "v7_broad_error": 0.24852800369262695
+    },
+    {
+      "id": "grandfather",
+      "source_box": [
+        285,
+        340,
+        360,
+        375
+      ],
+      "current_box": [
+        285,
+        340,
+        360,
+        375
+      ],
+      "source": {
+        "median_rgb": [
+          204.0,
+          154.0,
+          117.0
+        ],
+        "detail_rms": 0.36816081404685974,
+        "broad_rms": 2.228954553604126,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          194.0,
+          160.0,
+          115.0
+        ],
+        "detail_rms": 0.9204444289207458,
+        "broad_rms": 3.044506788253784,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          205.0,
+          155.0,
+          118.0
+        ],
+        "detail_rms": 0.6496602892875671,
+        "broad_rms": 1.2070491313934326,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 11.832159566199232,
+      "v6_detail_error": 0.5522836148738861,
+      "v6_broad_error": 0.8155522346496582,
+      "v7_rgb_error": 1.7320508075688772,
+      "v7_detail_error": 0.2814994752407074,
+      "v7_broad_error": 1.0219054222106934
+    },
+    {
+      "id": "blond",
+      "source_box": [
+        535,
+        663,
+        557,
+        680
+      ],
+      "current_box": [
+        535,
+        663,
+        557,
+        680
+      ],
+      "source": {
+        "median_rgb": [
+          238.0,
+          199.0,
+          164.0
+        ],
+        "detail_rms": 0.39229315519332886,
+        "broad_rms": 0.7300904989242554,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          223.0,
+          183.0,
+          131.0
+        ],
+        "detail_rms": 1.1412029266357422,
+        "broad_rms": 1.3397936820983887,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          236.0,
+          198.0,
+          163.0
+        ],
+        "detail_rms": 0.7755786776542664,
+        "broad_rms": 0.5252611041069031,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 39.6232255123179,
+      "v6_detail_error": 0.7489097714424133,
+      "v6_broad_error": 0.6097031831741333,
+      "v7_rgb_error": 2.449489742783178,
+      "v7_detail_error": 0.3832855224609375,
+      "v7_broad_error": 0.2048293948173523
+    },
+    {
+      "id": "girl",
+      "source_box": [
+        178,
+        709,
+        197,
+        722
+      ],
+      "current_box": [
+        178,
+        709,
+        197,
+        722
+      ],
+      "source": {
+        "median_rgb": [
+          215.0,
+          161.0,
+          125.0
+        ],
+        "detail_rms": 0.3494096100330353,
+        "broad_rms": 0.5444952845573425,
+        "skin_coverage": 1.0
+      },
+      "v6": {
+        "median_rgb": [
+          210.0,
+          155.0,
+          111.0
+        ],
+        "detail_rms": 1.2872282266616821,
+        "broad_rms": 3.1203277111053467,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          215.0,
+          160.0,
+          125.0
+        ],
+        "detail_rms": 0.785088062286377,
+        "broad_rms": 3.368772506713867,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 16.0312195418814,
+      "v6_detail_error": 0.9378186166286469,
+      "v6_broad_error": 2.575832426548004,
+      "v7_rgb_error": 1.0,
+      "v7_detail_error": 0.4356784522533417,
+      "v7_broad_error": 2.8242772221565247
+    },
+    {
+      "id": "mother",
+      "source_box": [
+        307,
+        660,
+        324,
+        672
+      ],
+      "current_box": [
+        278,
+        800,
+        295,
+        812
+      ],
+      "source": {
+        "median_rgb": [
+          222.0,
+          167.0,
+          121.0
+        ],
+        "detail_rms": 1.0578768253326416,
+        "broad_rms": 1.185652732849121,
+        "skin_coverage": 0.9068627450980392
+      },
+      "v6": {
+        "median_rgb": [
+          214.0,
+          170.0,
+          120.0
+        ],
+        "detail_rms": 0.980166494846344,
+        "broad_rms": 0.9186179041862488,
+        "skin_coverage": 1.0
+      },
+      "v7": {
+        "median_rgb": [
+          222.0,
+          167.0,
+          122.0
+        ],
+        "detail_rms": 0.6478456854820251,
+        "broad_rms": 0.3299282193183899,
+        "skin_coverage": 1.0
+      },
+      "v6_rgb_error": 8.602325267042627,
+      "v6_detail_error": 0.07771033048629761,
+      "v6_broad_error": 0.2670348286628723,
+      "v7_rgb_error": 1.0,
+      "v7_detail_error": 0.41003113985061646,
+      "v7_broad_error": 0.8557245135307312
+    }
+  ],
+  "hair": [
+    {
+      "id": "spiky",
+      "time": 5,
+      "box": [
+        185,
+        320,
+        640,
+        535
+      ],
+      "v6_dark_region_iou": 0.6985445325134266,
+      "v7_dark_region_iou": 0.7240878269292864
+    },
+    {
+      "id": "youth",
+      "time": 12,
+      "box": [
+        397,
+        515,
+        640,
+        650
+      ],
+      "v6_dark_region_iou": 0.8218476126622288,
+      "v7_dark_region_iou": 0.8437610284850012
+    },
+    {
+      "id": "narrator",
+      "time": 47.3,
+      "box": [
+        145,
+        265,
+        590,
+        415
+      ],
+      "v6_dark_region_iou": 0.8036088649296197,
+      "v7_dark_region_iou": 0.8242680914977962
+    }
+  ],
+  "pinch": [
+    {
+      "time": 90.8,
+      "v6_skin_iou": 0.4192997438087105,
+      "v7_skin_iou": 0.5395209580838324,
+      "v6_ink_anchor_error": 4.008893966674805,
+      "v7_ink_anchor_error": 0.0,
+      "v6_center_error": 11.834895960359004,
+      "v7_center_error": 0.8143426670032333,
+      "finger_gap_pixels": {
+        "source": [
+          18,
+          3
+        ],
+        "v6": [
+          5,
+          4
+        ],
+        "v7": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "time": 91.2,
+      "v6_skin_iou": 0.5140405616224649,
+      "v7_skin_iou": 0.6329052969502408,
+      "v6_ink_anchor_error": 0.1428571492433548,
+      "v7_ink_anchor_error": 0.0,
+      "v6_center_error": 2.7328642914490735,
+      "v7_center_error": 0.6612368752843915,
+      "finger_gap_pixels": {
+        "source": [
+          31,
+          18
+        ],
+        "v6": [
+          5,
+          3
+        ],
+        "v7": [
+          17,
+          13
+        ]
+      }
+    },
+    {
+      "time": 92.4,
+      "v6_skin_iou": 0.4858234714003945,
+      "v7_skin_iou": 0.6640736624861089,
+      "v6_ink_anchor_error": 6.2139081954956055,
+      "v7_ink_anchor_error": 0.0,
+      "v6_center_error": 18.974486049236212,
+      "v7_center_error": 0.48119796402570164,
+      "finger_gap_pixels": {
+        "source": [
+          17,
+          18
+        ],
+        "v6": [
+          5,
+          3
+        ],
+        "v7": [
+          13,
+          11
+        ]
+      }
+    }
+  ],
+  "eyes": [
+    {
+      "id": "spiky",
+      "time": 5,
+      "v6_box_error": 1.9375,
+      "v7_box_error": 1.9375
+    },
+    {
+      "id": "spiky",
+      "time": 5.6,
+      "v6_box_error": 3.875,
+      "v7_box_error": 3.875
+    },
+    {
+      "id": "elder",
+      "time": 16,
+      "v6_box_error": 1.1875,
+      "v7_box_error": 1.1875
+    },
+    {
+      "id": "elder",
+      "time": 15.3,
+      "v6_box_error": 1.0625,
+      "v7_box_error": 1.0625
+    },
+    {
+      "id": "narrator",
+      "time": 47.3,
+      "v6_box_error": 1.0625,
+      "v7_box_error": 1.0625
+    },
+    {
+      "id": "narrator",
+      "time": 48.2,
+      "v6_box_error": 1.0,
+      "v7_box_error": 1.0
+    },
+    {
+      "id": "doctor",
+      "time": 56.3,
+      "v6_box_error": 5.375,
+      "v7_box_error": 5.375
+    },
+    {
+      "id": "doctor",
+      "time": 55.9,
+      "v6_box_error": 5.25,
+      "v7_box_error": 5.25
+    },
+    {
+      "id": "blond",
+      "time": 75.5,
+      "v6_box_error": 5.125,
+      "v7_box_error": 5.125
+    },
+    {
+      "id": "blond",
+      "time": 73.4,
+      "v6_box_error": 5.125,
+      "v7_box_error": 5.125
+    },
+    {
+      "id": "girl",
+      "time": 22,
+      "v6_box_error": 4.1875,
+      "v7_box_error": 4.1875
+    },
+    {
+      "id": "girl",
+      "time": 23,
+      "v6_box_error": 4.75,
+      "v7_box_error": 4.75
+    },
+    {
+      "id": "grandfather",
+      "time": 8.2,
+      "v6_box_error": 3.4375,
+      "v7_box_error": 3.4375
+    },
+    {
+      "id": "grandfather",
+      "time": 8.6,
+      "v6_box_error": 3.8125,
+      "v7_box_error": 3.8125
+    }
+  ],
+  "pinch_mask_method": "Same palm-bounded finger component union on source/v6/v7; excludes similarly colored background islands outside the palm horizontal extent. Different from the historical v6 union.",
+  "method": "Authored source patches, fitted hair regions, and manually observed pinch ink landmarks. These are development/regression diagnostics, not independent perceptual or whole-film quality scores.",
+  "reference_quality_matched": false,
+  "human_listening_review": false,
+  "summary": {
+    "v6_skin_rgb_error": 15.054317390719023,
+    "v6_skin_detail_error": 0.5679861207803091,
+    "v6_skin_broad_error": 0.9631614486376444,
+    "v6_hair_iou": 0.7746670033684251,
+    "v6_pinch_iou": 0.47305459227719,
+    "v6_eye_box_error": 3.3705357142857144,
+    "v7_skin_rgb_error": 1.3506924494489132,
+    "v7_skin_detail_error": 0.416228261258867,
+    "v7_skin_broad_error": 0.7354388394289546,
+    "v7_hair_iou": 0.7973723156373612,
+    "v7_pinch_iou": 0.612166639173394,
+    "v7_eye_box_error": 3.3705357142857144
+  },
+  "film_sha256": {
+    "reference-01": "eccc4b3206e1125ad5b38bfa9893d8d2ec93f8d79c61089e266521749e13c1e3",
+    "reference-02": "591294d9a3345e8aaddb40f240f143772e97e098e6117511414ee4a0eecfc611"
+  },
+  "encoded_pinch_motion": {
+    "samples": 72,
+    "source_frequency_hz": 2.229,
+    "v6_palm_y_rmse": 12.97218471744364,
+    "v7_palm_y_rmse": 1.2211449667868908
+  }
+}

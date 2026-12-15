@@ -1,0 +1,29 @@
+{
+  "renderer_sha256": "c846ef43034301ca98a323c8be5cfa8d9a51f21243ce5dbdc1ea0235b3d27214",
+  "projects": {
+    "reference-01": {
+      "frames": 1785,
+      "max_reach_error": 0,
+      "worstReach": [],
+      "max_limb_travel_per_frame": 55.04183823262235,
+      "jumps": [],
+      "max_travel_over_0_2ms": 0.3344710788596417,
+      "discontinuities": [],
+      "planted_foot_drift": 0,
+      "max_shoulder_contact_error": null
+    },
+    "reference-02": {
+      "frames": 3177,
+      "max_reach_error": 0,
+      "worstReach": [],
+      "max_limb_travel_per_frame": 81.41736534653307,
+      "jumps": [],
+      "max_travel_over_0_2ms": 0.45092627019129855,
+      "discontinuities": [],
+      "planted_foot_drift": null,
+      "max_shoulder_contact_error": 0.149998859084206
+    }
+  },
+  "human_listening_review": false,
+  "reference_quality_matched": false
+}

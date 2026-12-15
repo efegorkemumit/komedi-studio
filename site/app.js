@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-video]').forEach(b=>b.addEventListener('click',()=>{const v=document.getElementById(b.dataset.video);v.pause();v.src=b.dataset.file;v.load();document.querySelectorAll('[data-video]').forEach(x=>{if(x.dataset.video===b.dataset.video)x.classList.add('secondary')});b.classList.remove('secondary')}));

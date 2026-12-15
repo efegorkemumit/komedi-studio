@@ -1,0 +1,523 @@
+{
+  "method": "Assistant visually labeled quarter-second source crops, then used for v4 calibration. Regression data, not held-out evidence.",
+  "labels": [
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 142,
+      "requested_time": 4.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 158,
+      "requested_time": 5.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 172,
+      "requested_time": 5.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 188,
+      "requested_time": 6.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 202,
+      "requested_time": 6.75,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 218,
+      "requested_time": 7.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 232,
+      "requested_time": 7.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 248,
+      "requested_time": 8.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 698,
+      "requested_time": 23.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 772,
+      "requested_time": 25.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 848,
+      "requested_time": 28.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 938,
+      "requested_time": 31.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1042,
+      "requested_time": 34.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1418,
+      "requested_time": 47.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1448,
+      "requested_time": 48.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 8,
+      "requested_time": 0.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 68,
+      "requested_time": 2.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 278,
+      "requested_time": 9.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 322,
+      "requested_time": 10.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 398,
+      "requested_time": 13.25,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 458,
+      "requested_time": 15.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 518,
+      "requested_time": 17.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 592,
+      "requested_time": 19.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1118,
+      "requested_time": 37.25,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1478,
+      "requested_time": 49.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1628,
+      "requested_time": 54.25,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 338,
+      "requested_time": 11.25,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 382,
+      "requested_time": 12.75,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1132,
+      "requested_time": 37.75,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1178,
+      "requested_time": 39.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 338,
+      "requested_time": 11.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 428,
+      "requested_time": 14.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 548,
+      "requested_time": 18.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 608,
+      "requested_time": 20.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 878,
+      "requested_time": 29.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1342,
+      "requested_time": 44.75,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1358,
+      "requested_time": 45.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1388,
+      "requested_time": 46.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1418,
+      "requested_time": 47.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1448,
+      "requested_time": 48.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1522,
+      "requested_time": 50.75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1598,
+      "requested_time": 53.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1808,
+      "requested_time": 60.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2138,
+      "requested_time": 71.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2228,
+      "requested_time": 74.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2378,
+      "requested_time": 79.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2588,
+      "requested_time": 86.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2648,
+      "requested_time": 88.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2828,
+      "requested_time": 94.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2932,
+      "requested_time": 97.75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3038,
+      "requested_time": 101.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 38,
+      "requested_time": 1.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 82,
+      "requested_time": 2.75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 218,
+      "requested_time": 7.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1238,
+      "requested_time": 41.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2242,
+      "requested_time": 74.75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2258,
+      "requested_time": 75.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2288,
+      "requested_time": 76.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2828,
+      "requested_time": 94.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2948,
+      "requested_time": 98.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1088,
+      "requested_time": 36.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1208,
+      "requested_time": 40.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1298,
+      "requested_time": 43.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1672,
+      "requested_time": 55.75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1718,
+      "requested_time": 57.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1748,
+      "requested_time": 58.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1868,
+      "requested_time": 62.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1928,
+      "requested_time": 64.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 38,
+      "requested_time": 1.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 98,
+      "requested_time": 3.25,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 188,
+      "requested_time": 6.25,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 728,
+      "requested_time": 24.25,
+      "open": false
+    }
+  ]
+}

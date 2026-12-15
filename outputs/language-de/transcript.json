@@ -1,0 +1,175 @@
+{
+  "method": "local ASR + scripted text comparison; no phoneme alignment",
+  "segments": [
+    {
+      "start": 0.25,
+      "end": 5.83,
+      "text": "Friede sei mit dir. Mein Freund, willst du nicht einmal Gottes Gruß erwidern?",
+      "words": [
+        {
+          "start": 0.25,
+          "end": 0.89,
+          "word": " Friede",
+          "probability": 0.6227813512086868
+        },
+        {
+          "start": 0.89,
+          "end": 1.13,
+          "word": " sei",
+          "probability": 0.9855648875236511
+        },
+        {
+          "start": 1.13,
+          "end": 1.39,
+          "word": " mit",
+          "probability": 0.9984476566314697
+        },
+        {
+          "start": 1.39,
+          "end": 1.65,
+          "word": " dir.",
+          "probability": 0.8775543570518494
+        },
+        {
+          "start": 2.17,
+          "end": 2.43,
+          "word": " Mein",
+          "probability": 0.9510344862937927
+        },
+        {
+          "start": 2.43,
+          "end": 2.81,
+          "word": " Freund,",
+          "probability": 0.9986262321472168
+        },
+        {
+          "start": 3.33,
+          "end": 3.49,
+          "word": " willst",
+          "probability": 0.6459378600120544
+        },
+        {
+          "start": 3.49,
+          "end": 3.71,
+          "word": " du",
+          "probability": 0.8801820278167725
+        },
+        {
+          "start": 3.71,
+          "end": 3.87,
+          "word": " nicht",
+          "probability": 0.9970641732215881
+        },
+        {
+          "start": 3.87,
+          "end": 4.21,
+          "word": " einmal",
+          "probability": 0.9970558881759644
+        },
+        {
+          "start": 4.21,
+          "end": 4.63,
+          "word": " Gottes",
+          "probability": 0.9929981231689453
+        },
+        {
+          "start": 4.63,
+          "end": 5.17,
+          "word": " Gruß",
+          "probability": 0.800744503736496
+        },
+        {
+          "start": 5.17,
+          "end": 5.65,
+          "word": " erwidern?",
+          "probability": 0.9736371437708536
+        }
+      ]
+    },
+    {
+      "start": 6.23,
+      "end": 11.190000000000001,
+      "text": "Warum bringst du mir den Gruß von jemand anderem? Hast du keinen eigenen?",
+      "words": [
+        {
+          "start": 6.23,
+          "end": 6.69,
+          "word": " Warum",
+          "probability": 0.8532035946846008
+        },
+        {
+          "start": 6.69,
+          "end": 7.11,
+          "word": " bringst",
+          "probability": 0.9794674515724182
+        },
+        {
+          "start": 7.11,
+          "end": 7.23,
+          "word": " du",
+          "probability": 0.8312981724739075
+        },
+        {
+          "start": 7.23,
+          "end": 7.390000000000001,
+          "word": " mir",
+          "probability": 0.9950843453407288
+        },
+        {
+          "start": 7.390000000000001,
+          "end": 7.57,
+          "word": " den",
+          "probability": 0.9881062507629395
+        },
+        {
+          "start": 7.57,
+          "end": 8.05,
+          "word": " Gruß",
+          "probability": 0.9248480200767517
+        },
+        {
+          "start": 8.05,
+          "end": 8.23,
+          "word": " von",
+          "probability": 0.9951984286308289
+        },
+        {
+          "start": 8.23,
+          "end": 8.49,
+          "word": " jemand",
+          "probability": 0.9906993508338928
+        },
+        {
+          "start": 8.49,
+          "end": 9.190000000000001,
+          "word": " anderem?",
+          "probability": 0.805383026599884
+        },
+        {
+          "start": 9.77,
+          "end": 10.01,
+          "word": " Hast",
+          "probability": 0.9894457459449768
+        },
+        {
+          "start": 10.01,
+          "end": 10.23,
+          "word": " du",
+          "probability": 0.9931784868240356
+        },
+        {
+          "start": 10.23,
+          "end": 10.49,
+          "word": " keinen",
+          "probability": 0.9904531240463257
+        },
+        {
+          "start": 10.49,
+          "end": 11.010000000000002,
+          "word": " eigenen?",
+          "probability": 0.9746086597442627
+        }
+      ]
+    }
+  ]
+}

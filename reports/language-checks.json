@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tr-elder",
+    "expected": "Selamünaleyküm. Hemşerim, Allah'ın selamını da mı almıyorsun?",
+    "recognized": "Selamünaleyküm. Hemşerim Allah 'ın selamını da mı almıyorsun?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  },
+  {
+    "id": "tr-spiky",
+    "expected": "Başkasının selamını niye getiriyorsun? Senin selamın yok mu?",
+    "recognized": "Başkasının selamını niye getiriyorsun? Senin selamın yok mu?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  },
+  {
+    "id": "en-elder",
+    "expected": "Peace be upon you. My friend, won't you even accept God's greeting?",
+    "recognized": "Peace be upon you, my friend. Won't you even accept God's greeting?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  },
+  {
+    "id": "en-spiky",
+    "expected": "Why bring someone else's greeting? Don't you have one of your own?",
+    "recognized": "Why bring someone else's greeting? Don't you have one of your own?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  },
+  {
+    "id": "de-elder",
+    "expected": "Friede sei mit dir. Mein Freund, willst du nicht einmal Gottes Gruß erwidern?",
+    "recognized": "Friede sei mit dir. Mein Freund, willst du nicht einmal Gottes Gruß erwidern?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  },
+  {
+    "id": "de-spiky",
+    "expected": "Warum bringst du mir den Gruß von jemand anderem? Hast du keinen eigenen?",
+    "recognized": "Warum bringst du mir den Gruß von jemand anderem? Hast du keinen eigenen?",
+    "similarity": 1.0,
+    "words_match": true,
+    "human_listening_review": false
+  }
+]

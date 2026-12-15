@@ -1,0 +1,733 @@
+{
+  "method": "source-mouth-measurement-v1",
+  "source_pixels_in_render": false,
+  "notes": "Authored mouth ROIs, source-frame color segmentation, normalized scalar controls only. Not audio phoneme alignment.",
+  "tracks": [
+    {
+      "actor": "blond",
+      "start": 0,
+      "end": 3.8,
+      "roi": [
+        202,
+        663,
+        278,
+        710
+      ],
+      "face_width": 175,
+      "teeth": true,
+      "shot": "proposal"
+    },
+    {
+      "actor": "girl",
+      "start": 0,
+      "end": 3.8,
+      "roi": [
+        465,
+        632,
+        539,
+        682
+      ],
+      "face_width": 170,
+      "teeth": true,
+      "shot": "proposal"
+    },
+    {
+      "actor": "grandfather",
+      "start": 3.8,
+      "end": 7.7,
+      "roi": [
+        149,
+        638,
+        205,
+        659
+      ],
+      "face_width": 145,
+      "teeth": true,
+      "shot": "family",
+      "min_height_ratio": 0.02,
+      "min_thickness_ratio": 0.014,
+      "min_red": 40,
+      "red_green_ratio": 1.25,
+      "red_blue_ratio": 1.15,
+      "min_width_ratio": 0.08
+    },
+    {
+      "actor": "mother",
+      "start": 3.8,
+      "end": 7.7,
+      "roi": [
+        319,
+        641,
+        376,
+        678
+      ],
+      "face_width": 155,
+      "teeth": true,
+      "shot": "family"
+    },
+    {
+      "actor": "girl",
+      "start": 3.8,
+      "end": 7.7,
+      "roi": [
+        463,
+        668,
+        524,
+        705
+      ],
+      "face_width": 140,
+      "teeth": true,
+      "shot": "family"
+    },
+    {
+      "actor": "blond",
+      "start": 3.8,
+      "end": 7.7,
+      "roi": [
+        583,
+        625,
+        650,
+        667
+      ],
+      "face_width": 150,
+      "teeth": true,
+      "shot": "family"
+    },
+    {
+      "actor": "grandfather",
+      "start": 7.7,
+      "end": 9.0,
+      "roi": [
+        280,
+        582,
+        393,
+        654
+      ],
+      "face_width": 350,
+      "teeth": true,
+      "shot": "grandfather"
+    },
+    {
+      "actor": "blond",
+      "start": 9.0,
+      "end": 10.066666666666666,
+      "roi": [
+        304,
+        580,
+        466,
+        665
+      ],
+      "face_width": 380,
+      "teeth": true,
+      "shot": "boy"
+    },
+    {
+      "actor": "narrator",
+      "start": 10.066666666666666,
+      "end": 13.433333333333334,
+      "roi": [
+        529,
+        587,
+        617,
+        644
+      ],
+      "face_width": 185,
+      "teeth": true,
+      "shot": "terrace_wide"
+    },
+    {
+      "actor": "blond",
+      "start": 10.066666666666666,
+      "end": 13.433333333333334,
+      "roi": [
+        174,
+        579,
+        246,
+        635
+      ],
+      "face_width": 185,
+      "teeth": true,
+      "shot": "terrace_wide"
+    },
+    {
+      "actor": "narrator",
+      "start": 13.433333333333334,
+      "end": 17.366666666666667,
+      "roi": [
+        500,
+        684,
+        574,
+        750
+      ],
+      "face_width": 180,
+      "teeth": true,
+      "shot": "terrace_point"
+    },
+    {
+      "actor": "blond",
+      "start": 13.433333333333334,
+      "end": 17.366666666666667,
+      "roi": [
+        166,
+        617,
+        240,
+        668
+      ],
+      "face_width": 195,
+      "teeth": true,
+      "shot": "terrace_point"
+    },
+    {
+      "actor": "narrator",
+      "start": 17.366666666666667,
+      "end": 21.066666666666666,
+      "roi": [
+        305,
+        551,
+        477,
+        634
+      ],
+      "face_width": 400,
+      "teeth": true,
+      "shot": "terrace_close"
+    },
+    {
+      "actor": "girl",
+      "start": 21.066666666666666,
+      "end": 24.6,
+      "roi": [
+        215,
+        724,
+        286,
+        768
+      ],
+      "face_width": 175,
+      "teeth": true,
+      "shot": "couple"
+    },
+    {
+      "actor": "blond",
+      "start": 21.066666666666666,
+      "end": 24.6,
+      "roi": [
+        396,
+        650,
+        476,
+        707
+      ],
+      "face_width": 210,
+      "teeth": true,
+      "shot": "couple"
+    },
+    {
+      "actor": "narrator",
+      "start": 24.6,
+      "end": 30.2,
+      "roi": [
+        503,
+        682,
+        577,
+        754
+      ],
+      "face_width": 190,
+      "teeth": true,
+      "shot": "shoulder",
+      "roi_keys": [
+        {
+          "t": 24.6,
+          "value": [
+            503,
+            682,
+            577,
+            754
+          ]
+        },
+        {
+          "t": 26.65,
+          "value": [
+            503,
+            682,
+            577,
+            754
+          ]
+        },
+        {
+          "t": 27.2,
+          "value": [
+            365,
+            548,
+            467,
+            621
+          ]
+        },
+        {
+          "t": 30.2,
+          "value": [
+            365,
+            548,
+            467,
+            621
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "blond",
+      "start": 24.6,
+      "end": 30.2,
+      "roi": [
+        106,
+        650,
+        275,
+        715
+      ],
+      "face_width": 200,
+      "teeth": true,
+      "shot": "shoulder"
+    },
+    {
+      "actor": "narrator",
+      "start": 30.2,
+      "end": 34.35,
+      "roi": [
+        265,
+        588,
+        335,
+        640
+      ],
+      "face_width": 140,
+      "teeth": true,
+      "shot": "hospital",
+      "ease": "linear",
+      "roi_keys": [
+        {
+          "t": 30.2,
+          "value": [
+            -173,
+            587,
+            -83,
+            653
+          ]
+        },
+        {
+          "t": 34.9,
+          "value": [
+            579,
+            587,
+            669,
+            653
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "blond",
+      "start": 30.2,
+      "end": 34.8,
+      "roi": [
+        120,
+        548,
+        182,
+        590
+      ],
+      "face_width": 145,
+      "teeth": true,
+      "shot": "hospital",
+      "ease": "linear",
+      "roi_keys": [
+        {
+          "t": 30.2,
+          "value": [
+            -322,
+            538,
+            -232,
+            604
+          ]
+        },
+        {
+          "t": 34.9,
+          "value": [
+            430,
+            538,
+            520,
+            604
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "doctor",
+      "start": 35.3,
+      "end": 44.4,
+      "roi": [
+        482,
+        569,
+        582,
+        638
+      ],
+      "face_width": 200,
+      "teeth": true,
+      "shot": "consult"
+    },
+    {
+      "actor": "narrator",
+      "start": 35.3,
+      "end": 44.4,
+      "roi": [
+        188,
+        614,
+        263,
+        669
+      ],
+      "face_width": 175,
+      "teeth": true,
+      "shot": "consult"
+    },
+    {
+      "actor": "blond",
+      "start": 35.3,
+      "end": 44.4,
+      "roi": [
+        38,
+        530,
+        101,
+        586
+      ],
+      "face_width": 180,
+      "teeth": true,
+      "shot": "consult"
+    },
+    {
+      "actor": "narrator",
+      "start": 44.4,
+      "end": 50.46666666666667,
+      "roi": [
+        308,
+        574,
+        426,
+        651
+      ],
+      "face_width": 420,
+      "teeth": true,
+      "shot": "aside",
+      "min_thickness_ratio": 0.017
+    },
+    {
+      "actor": "narrator",
+      "start": 50.46666666666667,
+      "end": 55.666666666666664,
+      "roi": [
+        175,
+        639,
+        330,
+        697
+      ],
+      "face_width": 190,
+      "teeth": true,
+      "shot": "joke",
+      "min_width_ratio": 0.09
+    },
+    {
+      "actor": "doctor",
+      "start": 50.46666666666667,
+      "end": 55.666666666666664,
+      "roi": [
+        476,
+        582,
+        580,
+        645
+      ],
+      "face_width": 215,
+      "teeth": true,
+      "shot": "joke"
+    },
+    {
+      "actor": "doctor",
+      "start": 55.666666666666664,
+      "end": 58.0,
+      "roi": [
+        285,
+        535,
+        482,
+        670
+      ],
+      "face_width": 470,
+      "teeth": true,
+      "shot": "doctor_close"
+    },
+    {
+      "actor": "doctor",
+      "start": 58.0,
+      "end": 59.9,
+      "roi": [
+        284,
+        535,
+        482,
+        667
+      ],
+      "face_width": 470,
+      "teeth": true,
+      "shot": "doctor_reply"
+    },
+    {
+      "actor": "narrator",
+      "start": 59.9,
+      "end": 66.6,
+      "roi": [
+        321,
+        610,
+        426,
+        681
+      ],
+      "face_width": 190,
+      "teeth": true,
+      "shot": "friends"
+    },
+    {
+      "actor": "doctor",
+      "start": 59.9,
+      "end": 66.6,
+      "roi": [
+        542,
+        568,
+        646,
+        644
+      ],
+      "face_width": 205,
+      "teeth": true,
+      "shot": "friends"
+    },
+    {
+      "actor": "blond",
+      "start": 59.9,
+      "end": 66.6,
+      "roi": [
+        107,
+        532,
+        180,
+        586
+      ],
+      "face_width": 180,
+      "teeth": true,
+      "shot": "friends"
+    },
+    {
+      "actor": "narrator",
+      "start": 66.6,
+      "end": 72.9,
+      "roi": [
+        42,
+        634,
+        142,
+        697
+      ],
+      "face_width": 190,
+      "teeth": true,
+      "shot": "operation"
+    },
+    {
+      "actor": "blond",
+      "start": 66.6,
+      "end": 72.9,
+      "roi": [
+        244,
+        625,
+        348,
+        731
+      ],
+      "face_width": 180,
+      "teeth": true,
+      "shot": "operation"
+    },
+    {
+      "actor": "narrator",
+      "start": 72.9,
+      "end": 77.9,
+      "roi": [
+        168,
+        599,
+        291,
+        678
+      ],
+      "face_width": 230,
+      "teeth": true,
+      "shot": "bed_close"
+    },
+    {
+      "actor": "blond",
+      "start": 72.9,
+      "end": 77.9,
+      "roi": [
+        482,
+        600,
+        589,
+        686
+      ],
+      "face_width": 250,
+      "teeth": true,
+      "shot": "bed_close"
+    },
+    {
+      "actor": "narrator",
+      "start": 77.9,
+      "end": 81.0,
+      "roi": [
+        270,
+        558,
+        440,
+        653
+      ],
+      "face_width": 405,
+      "teeth": true,
+      "shot": "thinking"
+    },
+    {
+      "actor": "narrator",
+      "start": 85.56666666666666,
+      "end": 90.4,
+      "roi": [
+        148,
+        638,
+        253,
+        706
+      ],
+      "face_width": 270,
+      "teeth": true,
+      "shot": "thought"
+    },
+    {
+      "actor": "blond",
+      "start": 85.56666666666666,
+      "end": 90.4,
+      "roi": [
+        520,
+        664,
+        614,
+        735
+      ],
+      "face_width": 290,
+      "teeth": true,
+      "shot": "thought"
+    },
+    {
+      "actor": "narrator",
+      "start": 90.4,
+      "end": 93.2,
+      "roi": [
+        184,
+        580,
+        296,
+        665
+      ],
+      "face_width": 250,
+      "teeth": true,
+      "shot": "little_cut"
+    },
+    {
+      "actor": "blond",
+      "start": 90.4,
+      "end": 93.2,
+      "roi": [
+        475,
+        594,
+        561,
+        668
+      ],
+      "face_width": 250,
+      "teeth": true,
+      "shot": "little_cut"
+    },
+    {
+      "actor": "narrator",
+      "start": 93.2,
+      "end": 97.2,
+      "roi": [
+        0,
+        559,
+        105,
+        640
+      ],
+      "face_width": 270,
+      "teeth": true,
+      "shot": "misunderstood"
+    },
+    {
+      "actor": "blond",
+      "start": 93.2,
+      "end": 97.2,
+      "roi": [
+        355,
+        597,
+        446,
+        690
+      ],
+      "face_width": 350,
+      "teeth": true,
+      "shot": "misunderstood"
+    },
+    {
+      "actor": "narrator",
+      "start": 97.2,
+      "end": 100.26666666666667,
+      "roi": [
+        118,
+        684,
+        183,
+        751
+      ],
+      "face_width": 170,
+      "teeth": true,
+      "shot": "panic"
+    },
+    {
+      "actor": "blond",
+      "start": 97.2,
+      "end": 100.26666666666667,
+      "roi": [
+        309,
+        674,
+        421,
+        795
+      ],
+      "face_width": 180,
+      "teeth": true,
+      "shot": "panic"
+    },
+    {
+      "actor": "narrator",
+      "start": 100.26666666666667,
+      "end": 105.9,
+      "roi": [
+        163,
+        636,
+        270,
+        700
+      ],
+      "face_width": 250,
+      "teeth": true,
+      "shot": "ending",
+      "max_red": 255,
+      "max_green": 180,
+      "red_green_ratio": 1.2,
+      "red_blue_ratio": 1.2
+    },
+    {
+      "actor": "blond",
+      "start": 100.26666666666667,
+      "end": 105.9,
+      "roi": [
+        444,
+        625,
+        571,
+        764
+      ],
+      "face_width": 250,
+      "teeth": true,
+      "shot": "ending",
+      "max_red": 255,
+      "max_green": 180,
+      "red_green_ratio": 1.2,
+      "red_blue_ratio": 1.2
+    }
+  ]
+}

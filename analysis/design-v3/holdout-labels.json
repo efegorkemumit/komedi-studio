@@ -1,0 +1,251 @@
+{
+  "method": "Fresh half-second timestamps chosen after threshold settings frozen; source crops labeled without model predictions",
+  "labels": [
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 135,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 165,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 195,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 225,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 255,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 705,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 855,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 15,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 45,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 105,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 315,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 405,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 525,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 675,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1125,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1485,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 15,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 45,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 75,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 105,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 225,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 285,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1245,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1815,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2265,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2835,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2955,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 465,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 555,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 885,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1365,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1425,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1515,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1575,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 1965,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2145,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2625,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1215,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1275,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1725,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1755,
+      "open": true
+    }
+  ]
+}

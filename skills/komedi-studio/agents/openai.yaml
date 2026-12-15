@@ -1,0 +1,6 @@
+interface:
+  display_name: "Komedi Studio"
+  short_description: "Referanslardan üç dilde 2D komedi videoları üret"
+  default_prompt: "$komedi-studio ile referans videoyu incele, kısa prova üret ve sonuçları karşılaştır."
+policy:
+  allow_implicit_invocation: true

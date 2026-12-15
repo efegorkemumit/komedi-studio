@@ -1,0 +1,11 @@
+{
+  "voice_provenance": "Efe Görkem Ümit / Çöp Adam Studio synthetic references, CC BY 4.0; Kokoro am_fenrir and am_michael → Chatterbox Multilingual V3",
+  "lines": [
+    {"id":"tr-elder","lang":"tr","actor":"elder","voice":"atlas","seed":731,"text":"Selamünaleyküm. Hemşerim, Allah'ın selamını da mı almıyorsun?"},
+    {"id":"tr-spiky","lang":"tr","actor":"spiky","voice":"eren","seed":733,"text":"Başkasının selamını niye getiriyorsun? Senin selamın yok mu?"},
+    {"id":"en-elder","lang":"en","actor":"elder","voice":"atlas","seed":735,"text":"Peace be upon you. My friend, won't you even accept God's greeting?"},
+    {"id":"en-spiky","lang":"en","actor":"spiky","voice":"eren","seed":737,"text":"Why bring someone else's greeting? Don't you have one of your own?"},
+    {"id":"de-elder","lang":"de","actor":"elder","voice":"atlas","seed":739,"text":"Friede sei mit dir. Mein Freund, willst du nicht einmal Gottes Gruß erwidern?"},
+    {"id":"de-spiky","lang":"de","actor":"spiky","voice":"eren","seed":741,"text":"Warum bringst du mir den Gruß von jemand anderem? Hast du keinen eigenen?"}
+  ]
+}

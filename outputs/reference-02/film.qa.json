@@ -1,0 +1,13 @@
+{
+  "frames": 3177,
+  "duration": 105.9,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "renderer_sha256": "c846ef43034301ca98a323c8be5cfa8d9a51f21243ce5dbdc1ea0235b3d27214",
+  "project_key": "5cbb9d97daa4d786b19eae5682d4f90de0021c80921f3176e3695116e2871eb3",
+  "file": "outputs/reference-02/film.mp4",
+  "audio": "none",
+  "sha256": "e52c48a50491cc4f3921735c18245d7ecb796f8e08c85896e95cf7e6f76b7878"
+}

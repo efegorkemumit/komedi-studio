@@ -1,0 +1,239 @@
+{
+  "method": "39 additional random source examples (seed 24101), visually labeled before predictions. The detector was later refined using different regression examples; this group is not an independent held-out test. One duplicate draw removed. Full source frames also checked where crops missed the mouth boundary.",
+  "labels": [
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1366,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1522,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1684,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1723,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1088,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 401,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 183,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1373,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1441,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 954,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 614,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 458,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 1076,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 1746,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 769,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "youth",
+      "frame": 304,
+      "open": false
+    },
+    {
+      "project": "reference-01",
+      "actor": "elder",
+      "frame": 33,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 187,
+      "open": true
+    },
+    {
+      "project": "reference-01",
+      "actor": "spiky",
+      "frame": 1454,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2282,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 1206,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 215,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "girl",
+      "frame": 133,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 3149,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1749,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2727,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 839,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 2965,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1697,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "mother",
+      "frame": 172,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2577,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2410,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 2887,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "blond",
+      "frame": 799,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 472,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "narrator",
+      "frame": 3151,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1242,
+      "open": false
+    },
+    {
+      "project": "reference-02",
+      "actor": "doctor",
+      "frame": 1624,
+      "open": true
+    },
+    {
+      "project": "reference-02",
+      "actor": "grandfather",
+      "frame": 139,
+      "open": false
+    }
+  ]
+}
